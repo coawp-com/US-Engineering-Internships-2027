@@ -2,7 +2,7 @@
 
 # US Engineering Internships 2027
 
-**1,570 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,566 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -13,7 +13,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>1,570 open roles</sub>
+<sub>1,566 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -480,9 +480,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Qualus** | Engineering – Substation Design, Intern | El Dorado, KS | — | Nov 11 | [Apply ↗](https://coawp.com/go/59b8bfd8-2c9c-4372-b16a-132fa78a24e0?from=github-us-engineering) |
 | **AMETEK** | Electrical Engineering, Co-op | Kent, OH | Spring 2027 | Nov 10 | [Apply ↗](https://coawp.com/go/73c6c18c-f2f1-445a-b080-06ad64764ff2?from=github-us-engineering) |
 | **Black & Veatch** | Structural Engineer – Transmission Line, Intern | Bloomington, MN | — | Nov 10 | [Apply ↗](https://coawp.com/go/edd3d7d0-91f0-4dee-9860-f73e8c8808d3?from=github-us-engineering) |
-| **Cenovus** | Student, Co-op | Lima, OH | Summer 2027<br><sub>4 months</sub> | Nov 10 | [Apply ↗](https://coawp.com/go/1f3ee5cb-915b-44ca-bd0d-922f43713217?from=github-us-engineering) |
-| ↳ | Student, Co-op | Superior, WI | Summer 2027<br><sub>4 months</sub> | Nov 10 | [Apply ↗](https://coawp.com/go/85b26a4f-3cc9-4006-a282-c164cecd1b0a?from=github-us-engineering) |
-| ↳ | Student, Co-op | Toledo, OH | Summer 2027<br><sub>4 months</sub> | Nov 10 | [Apply ↗](https://coawp.com/go/9ffab439-ddda-4e81-ba41-d89c5841dcd7?from=github-us-engineering) |
 | **Entrust** | Electrical Engineer, Co-op | Shakopee, MN | — | Nov 10 | [Apply ↗](https://coawp.com/go/b6ac422a-b1cd-451e-b427-48814c1bb6e2?from=github-us-engineering) |
 | **Hatch** | Controls & Automation Engineering, Intern | Pittsburgh, PA | — | Nov 10 | [Apply ↗](https://coawp.com/go/1b435027-7d31-4d97-8cd0-db64a52f7bad?from=github-us-engineering) |
 | ↳ | Electrical Engineering, Intern | Pittsburgh, PA | — | Nov 10 | [Apply ↗](https://coawp.com/go/7b6cd44a-82d2-416e-8428-0b7edc750f7c?from=github-us-engineering) |
@@ -1011,7 +1008,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Mechanical Engineering, Intern | Atlanta, GA | — | Oct 12 | [Apply ↗](https://coawp.com/go/6edb200b-0ab4-4cc6-9de0-691799cf70b2?from=github-us-engineering) |
 | **WSP** | Water Resources Engineering, Intern | South Jordan, UT | Summer 2027 | Oct 12 | [Apply ↗](https://coawp.com/go/0b484821-9835-4060-aacc-9c6c92019f3d?from=github-us-engineering) |
 | **Stantec** | Mining Engineering – Energy & Resources, Intern | Denver, CO | Summer 2027 | Oct 12 | [Apply ↗](https://coawp.com/go/736296c0-6f69-4dad-9a2f-fc4727d06281?from=github-us-engineering) |
-| **Cenovus** | Student, Co-op | Lima, OH<br>Columbus, OH<br><sub>+1 more</sub> | Fall 2027<br><sub>4 months</sub> | Oct 11 | [Apply ↗](https://coawp.com/go/4a52542a-99bc-470e-bc58-efdbc024441c?from=github-us-engineering) |
 | **HPE** | ASIC, Intern | Sunnyvale, CA | — | Oct 11 | [Apply ↗](https://coawp.com/go/af324492-8ac1-4891-8fde-67a3b8e7b66e?from=github-us-engineering) |
 | ↳ | Thermal/​Mechanical Engineering, Intern | Spring, TX | — | Oct 11 | [Apply ↗](https://coawp.com/go/35e21fb8-8d79-4868-805d-20451db8b925?from=github-us-engineering) |
 | ↳ | VLSI Design Verification, Intern | Fort Collins, CO | — | Oct 11 | [Apply ↗](https://coawp.com/go/da6ca0df-16ae-49fe-88c4-f04818c9be9a?from=github-us-engineering) |
