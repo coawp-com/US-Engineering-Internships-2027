@@ -2,7 +2,7 @@
 
 # US Engineering Internships 2027
 
-**1,570 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,569 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -13,7 +13,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>1,570 open roles</sub>
+<sub>1,569 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -1582,8 +1582,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Engineering Corporate Program Materials, Intern | Illinois | — | Aug 16 | [Apply ↗](https://coawp.com/go/4049097a-5183-4578-a677-5922f1be2e6b?from=github-us-engineering) |
 | **Parsons** | Bridge Engineering, Intern | Indianapolis, IN | Summer 2027 | Aug 10 | [Apply ↗](https://coawp.com/go/f32b5263-29e6-449a-be05-aeea02d7405d?from=github-us-engineering) |
 | ↳ | Roadway Engineering, Intern | Indianapolis, IN | Summer 2027 | Aug 10 | [Apply ↗](https://coawp.com/go/295643d8-cf17-4c4e-97e8-a68abc8c231c?from=github-us-engineering) |
-| **General Mills** | Manufacturing & Engineering Associate, Intern | Belvidere, IL<br>California<br><sub>+13 more</sub> | — | Aug 6 | [Apply ↗](https://coawp.com/go/07441576-0794-42fa-8a90-464d41c7c2de?from=github-us-engineering) |
-| **Parsons** | Bridge Engineering, Intern | New York City, NY | Summer 2027 | Aug 3 | [Apply ↗](https://coawp.com/go/7afe86e2-5007-4875-a2f4-7e749519e1f8?from=github-us-engineering) |
+| ↳ | Bridge Engineering, Intern | New York City, NY | Summer 2027 | Aug 3 | [Apply ↗](https://coawp.com/go/7afe86e2-5007-4875-a2f4-7e749519e1f8?from=github-us-engineering) |
 | **Curtiss-Wright** | Inspector, Intern | East Farmingdale, NY | — | Jul 12 | [Apply ↗](https://coawp.com/go/f6fea838-a9e6-492e-9212-0f5188cfaa6e?from=github-us-engineering) |
 | **Caterpillar** | Corporate – Manufacturing, Intern | Decatur, IL<br>Sanford, NC<br><sub>+7 more</sub> | Summer 2027 | Jun 30 | [Apply ↗](https://coawp.com/go/a5bb09fa-a786-4d2b-ad08-2106a9103de3?from=github-us-engineering) |
 | **EXP** | Mechanical, Co-op | Raleigh, NC | — | Jun 23 | [Apply ↗](https://coawp.com/go/5e1fb7f4-0119-49f0-b357-40307f33ee92?from=github-us-engineering) |
