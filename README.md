@@ -2,7 +2,7 @@
 
 # US Engineering Internships 2027
 
-**1,718 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,717 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -13,7 +13,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>1,718 open roles</sub>
+<sub>1,717 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -1649,7 +1649,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Stantec** | Civil Engineering – Transportation, Co-op | Rochester, NY | Spring, Summer 2027 | Sep 1 | [Apply ↗](https://coawp.com/go/73a76991-ddf9-41d8-8c8a-2bf57754a9ac?from=github-us-engineering) |
 | ↳ | Civil Engineering – Transportation, Co-op | Albany, NY | Spring, Summer 2027 | Sep 1 | [Apply ↗](https://coawp.com/go/a532a3e8-da8a-4a74-ab1c-b766b8df3a05?from=github-us-engineering) |
 | **WSP** | Civil Engineering, Intern | Brentwood, TN<br>Knoxville, TN | Summer 2027<br><sub>3 months</sub> | Sep 1 | [Apply ↗](https://coawp.com/go/b3bf9f08-b294-4666-8d2b-f125df557c72?from=github-us-engineering) |
-| **GHD** | Engineering – Water, Intern | King of Prussia, PA | — | Sep 1 | [Apply ↗](https://coawp.com/go/000a856f-8a8f-49e7-959c-d87f41653302?from=github-us-engineering) |
 | **Syngenta** | Engineering – Seed Quality, Intern | Nampa, ID | — | Sep 1 | [Apply ↗](https://coawp.com/go/a4d4a422-293e-4277-bdcb-8b6b89e79490?from=github-us-engineering) |
 | **GHD** | Structural Engineering, Intern | Tampa, FL | — | Sep 1 | [Apply ↗](https://coawp.com/go/ec23eb87-6cca-47c5-b1a5-916f97defafd?from=github-us-engineering) |
 | **Stantec** | Civil Engineering – Water, Intern | Houston, TX | Summer 2027 | Sep 1 | [Apply ↗](https://coawp.com/go/2c10d0b5-681d-46e0-b687-bbbf83f3b315?from=github-us-engineering) |
