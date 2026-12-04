@@ -35,7 +35,8 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Health, Safety & Environment Specialist, Intern | Freeport, IL | — | Dec 2 | [Apply ↗](https://coawp.com/go/2f8c8758-30d0-4a52-861e-91ead8bee469?from=github-us-engineering) |
 | ↳ | HSE Engineering, Intern | Muncie, IN | — | Dec 2 | [Apply ↗](https://coawp.com/go/e9f242a7-8d5b-482d-9e5c-81d90aa5b621?from=github-us-engineering) |
 | **AMETEK** | Engineering, Intern | Westerly, RI | — | Dec 2 | [Apply ↗](https://coawp.com/go/b79f4923-8a97-4c15-9de9-8a5c9a4981d3?from=github-us-engineering) |
-| **Black & Veatch** | Power System Protection – Studies, Intern | Houston, TX | — | Dec 2 | [Apply ↗](https://coawp.com/go/d868eb5c-60a8-4c07-8054-7405f1a82823?from=github-us-engineering) |
+| **Black & Veatch** | Power System Protection – Relays, Intern | Houston, TX | — | Dec 2 | [Apply ↗](https://coawp.com/go/f5237f37-f57c-4a0e-9e6f-1e0f638dbbca?from=github-us-engineering) |
+| ↳ | Power System Protection – Studies, Intern | Houston, TX | — | Dec 2 | [Apply ↗](https://coawp.com/go/d868eb5c-60a8-4c07-8054-7405f1a82823?from=github-us-engineering) |
 | **Epiroc** | Product Support, Intern | Garland, TX | — | Dec 2 | [Apply ↗](https://coawp.com/go/dfc96c55-f63b-4a0b-b986-e7a5a10b4538?from=github-us-engineering) |
 | **Intel** | SOC Design Verification, Intern | Santa Clara, CA | — | Dec 2 | [Apply ↗](https://coawp.com/go/e4cca12a-bd9f-46dc-a45e-2baf51789a35?from=github-us-engineering) |
 | **John Deere** | Industrial Engineering, Student | East Moline, IL | — | Dec 2 | [Apply ↗](https://coawp.com/go/887362c9-a6d7-48dc-9d0e-087bd2d47daf?from=github-us-engineering) |
@@ -856,8 +857,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Thermo Fisher** | Engineering, Co-op | Allentown, PA | — | Oct 26 | [Apply ↗](https://coawp.com/go/f400ee0d-a835-48c2-bdf6-e88a009e0d9d?from=github-us-engineering) |
 | **Trane Technologies** | Quality Engineer, Intern | Greenville, SC | 4 months | Oct 26 | [Apply ↗](https://coawp.com/go/869355be-6014-4643-a7af-53d837c8dbb4?from=github-us-engineering) |
 | **WSP** | Geotechnical Engineering, Intern | Las Cruces, NM | Winter, Spring 2027 | Oct 26 | [Apply ↗](https://coawp.com/go/ad028dba-830f-4655-89de-2cfe1ecb138f?from=github-us-engineering) |
-| **Veolia** | Quality Engineering, Intern | Boulder, CO | — | Oct 26 | [Apply ↗](https://coawp.com/go/4394394e-2413-43e7-a015-2d15877a3547?from=github-us-engineering) |
-| **WSP** | Structural Engineering, Intern | Lakewood, CO<br>Richmond, VA | Summer 2027<br><sub>3 months</sub> | Oct 26 | [Apply ↗](https://coawp.com/go/4263906a-bca6-4ec3-b638-4c5dbd6f6e2a?from=github-us-engineering) |
+| ↳ | Structural Engineering, Intern | Lakewood, CO<br>Richmond, VA | Summer 2027<br><sub>3 months</sub> | Oct 26 | [Apply ↗](https://coawp.com/go/4263906a-bca6-4ec3-b638-4c5dbd6f6e2a?from=github-us-engineering) |
 | ↳ | Civil Engineering, Intern | Buffalo, NY | Summer 2027 | Oct 26 | [Apply ↗](https://coawp.com/go/39e07107-5dbc-42dd-aa81-c17547a3cd59?from=github-us-engineering) |
 | **AbbVie** | Packaging, Co-op | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027<br><sub>6 months</sub> | Oct 26 | [Apply ↗](https://coawp.com/go/fa89253e-7332-4018-9d64-6c1c31d6d670?from=github-us-engineering) |
 | **AECOM** | Inspection, Intern | Connecticut | — | Oct 26 | [Apply ↗](https://coawp.com/go/c49c56ce-b468-4925-b25a-bf4a6a3ec13f?from=github-us-engineering) |
