@@ -2,7 +2,7 @@
 
 # US Engineering Internships 2027
 
-**1,519 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,518 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -13,7 +13,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>1,519 open roles</sub>
+<sub>1,518 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -114,7 +114,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Kiewit** | Field Engineer – Dredging, Intern | Covington, LA | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/be62ca3a-2297-422c-b50f-971252718bd6?from=github-us-engineering) |
 | **Leonardo DRS** | Manufacturing Engineering, Intern | Menomonee Falls, WI | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/818fca47-eeb2-403d-866a-585fb760d2e8?from=github-us-engineering) |
 | ↳ | Mechanical Engineering, Intern | Melbourne, FL | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/97087910-c264-4b1a-a917-76f90d014022?from=github-us-engineering) |
-| ↳ | Technical – Mechanical, Intern | San Diego, CA | — | Dec 1 | [Apply ↗](https://coawp.com/go/fd59c351-8e63-4d67-8246-7845829903d2?from=github-us-engineering) |
 | **Microchip Technology** | Engineering, Intern | Chandler, AZ | — | Dec 1 | [Apply ↗](https://coawp.com/go/518bc5a2-2220-4a2b-8085-781ee3285cb7?from=github-us-engineering) |
 | **Moderna** | Maintenance & Operations (M&O) – Software, Co-op | Norwood, MA<br>United States | Winter 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/410953d7-1d21-4c44-9537-24cf188a9482?from=github-us-engineering) |
 | **Motorola Solutions** | Presales Systems Engineer, Intern | San Diego, CA<br>Allen, TX | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/48484ec8-a4a0-477c-a7e2-8b5ef05c0f5d?from=github-us-engineering) |
