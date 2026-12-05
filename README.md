@@ -2,7 +2,7 @@
 
 # US Engineering Internships 2027
 
-**1,529 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,527 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -13,7 +13,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>1,529 open roles</sub>
+<sub>1,527 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -174,7 +174,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Jabil** | Product Verification Test Engineering, Intern | St. Petersburg, FL | Summer 2027 | Nov 29 | [Apply ↗](https://coawp.com/go/d101431f-f00e-47c5-b93b-5c8c3609305b?from=github-us-engineering) |
 | **Kiewit** | Engineering, Intern | Gillette, WY | — | Nov 29 | [Apply ↗](https://coawp.com/go/82ffbf61-0b19-47ed-b382-9d9424599c85?from=github-us-engineering) |
 | ↳ | Field/​Office Engineer – Eastern District, Intern | Woodcliff Lake, NJ | Summer 2027<br><sub>4 months</sub> | Nov 29 | [Apply ↗](https://coawp.com/go/47882426-f021-4751-8bb1-6f0827a3e580?from=github-us-engineering) |
-| **NVIDIA** | Hardware Applications Engineering – Physical AI, Intern | Santa Clara, CA | Summer 2027 | Nov 29 | [Apply ↗](https://coawp.com/go/a352f047-d0cc-4b8a-ac13-a60f36bf1a6f?from=github-us-engineering) |
 | **Parsons** | Roadway Engineering, Intern | Miami, FL | — | Nov 29 | [Apply ↗](https://coawp.com/go/6ec89626-6203-412d-97e3-cea66784efa0?from=github-us-engineering) |
 | **Rockwell Automation** | Mechanical Design Engineer, Intern | East Setauket, NY | Summer 2027 | Nov 29 | [Apply ↗](https://coawp.com/go/cd2874f3-fc60-4b9a-b04f-6016e97b4dea?from=github-us-engineering) |
 | **RTX (Pratt & Whitney, Collins)** | Mechanical Engineer, Intern | Texas | Summer 2027 | Nov 29 | [Apply ↗](https://coawp.com/go/63965725-ccd6-41ff-909d-fff55417fc81?from=github-us-engineering) |
@@ -529,7 +528,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Civil Engineering, Intern | Atlanta, GA | Summer 2027 | Nov 9 | [Apply ↗](https://coawp.com/go/d715df4f-b399-4544-ac65-5f995c64549e?from=github-us-engineering) |
 | **Skydio** | Systems Engineering, Intern | San Mateo, CA<br><sub>Remote</sub> | Summer 2027 | Nov 9 | [Apply ↗](https://coawp.com/go/5880486a-ec22-482e-ab25-d672eac1193f?from=github-us-engineering) |
 | **StandardAero** | Engineering, Co-op | Hillsboro, OH | — | Nov 9 | [Apply ↗](https://coawp.com/go/8899ac0f-1008-4509-a2dc-e2d5321efc07?from=github-us-engineering) |
-| **NBCUniversal** | Media Tech – Product & Engineering, Intern | Miami, FL | Summer 2027 | Nov 9 | [Apply ↗](https://coawp.com/go/b540cdf5-9053-4824-afbe-108a17eb47d8?from=github-us-engineering) |
 | **WSP** | Power System Optimization, Intern | Houston, TX | Spring 2027 | Nov 9 | [Apply ↗](https://coawp.com/go/959c4d5a-d2fb-4f4a-9475-22fd2c4a859a?from=github-us-engineering) |
 | **AECOM** | Mechanical Engineering, Intern | Roanoke, VA<br><sub>Hybrid</sub> | — | Nov 9 | [Apply ↗](https://coawp.com/go/53f31fed-8810-4f76-86a0-7ff60f17734a?from=github-us-engineering) |
 | **Arcadis** | Transportation Planning, Intern | Atlanta, GA<br><sub>Hybrid</sub> | — | Nov 9 | [Apply ↗](https://coawp.com/go/38ca49a1-672f-4842-a638-4dccfe7bc55d?from=github-us-engineering) |
