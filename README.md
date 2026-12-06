@@ -2,7 +2,7 @@
 
 # US Engineering Internships 2027
 
-**1,180 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,179 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -13,7 +13,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>1,180 open roles</sub>
+<sub>1,179 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -284,7 +284,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Nuclear Engineering, Intern | Cranberry Township, PA | Summer 2027<br><sub>4 months</sub> | Nov 18 | [Apply ↗](https://coawp.com/go/c0984248-6569-43d0-8ca6-b0af3df6a28a?from=github-us-engineering) |
 | **Lightmatter** | Photonics Circuit Simulation, Intern | Mountain View, CA | Summer 2027 | Nov 18 | [Apply ↗](https://coawp.com/go/02c73084-e73a-4c12-b672-439f1ac219b2?from=github-us-engineering) |
 | **Cummins** | Chemical Systems, Co-op | Columbus, IN<br><sub>Hybrid</sub> | 4, 6 or 12 months | Nov 18 | [Apply ↗](https://coawp.com/go/5f93609d-2473-4875-b215-300a356ac466?from=github-us-engineering) |
-| **Emerson** | Engineering, Co-op | Louisville, KY | Spring 2027 | Nov 18 | [Apply ↗](https://coawp.com/go/e82041fe-7983-4dfa-9004-686430e77986?from=github-us-engineering) |
 | **AECOM** | Traffic/​ITS, Intern | Grand Rapids, MI<br><sub>Hybrid</sub> | Summer 2027 | Nov 18 | [Apply ↗](https://coawp.com/go/aa42f91f-5e0a-438d-9ce6-b7090daf4c26?from=github-us-engineering) |
 | **WSP** | Mechanical Engineering, Intern | Milwaukee, WI | Summer 2027<br><sub>3 months</sub> | Nov 18 | [Apply ↗](https://coawp.com/go/d34eb59f-9d1a-4ac2-8151-dd2be275f343?from=github-us-engineering) |
 | **AECOM** | Civil Engineering, Intern | Murray, UT | Summer 2027 | Nov 18 | [Apply ↗](https://coawp.com/go/1dafd267-0088-421e-977c-3d9c8a8dba0b?from=github-us-engineering) |
