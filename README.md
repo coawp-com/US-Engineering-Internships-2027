@@ -2,7 +2,7 @@
 
 # US Engineering Internships 2027
 
-**1,168 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,167 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -13,7 +13,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>1,168 open roles</sub>
+<sub>1,167 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -345,7 +345,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Transportation Planning, Intern | Boston, MA<br>Portland, ME<br><sub>+2 more</sub> | Summer 2027 | Nov 13 | [Apply ↗](https://coawp.com/go/01f72430-5f66-4427-a667-d45f2ff12a51?from=github-us-engineering) |
 | **Texas Instruments** | Product Engineering Failure Analysis, Intern | Dallas, TX | — | Nov 13 | [Apply ↗](https://coawp.com/go/f726172b-cd3e-4d2c-8630-da367edd28c0?from=github-us-engineering) |
 | **Nabors** | Civil/​Structural Engineering, Intern | Houston, TX | — | Nov 13 | [Apply ↗](https://coawp.com/go/f332b035-20b0-4b47-baa7-7ab86cc778af?from=github-us-engineering) |
-| **Microsoft** | Electrical Engineering PhD, Intern | Redmond, WA | — | Nov 13 | [Apply ↗](https://coawp.com/go/8e685dda-bc05-4a0b-bb94-d2c678ef081b?from=github-us-engineering) |
 | **Texas Instruments** | Analog Design Eng – High-Speed/​RF/​mm-Wave, Intern | Dallas, TX | — | Nov 13 | [Apply ↗](https://coawp.com/go/81ef80fd-c690-4851-9922-d9681b00634c?from=github-us-engineering) |
 | ↳ | Analog Design Eng – GaN Device, Intern | Santa Clara, CA | — | Nov 13 | [Apply ↗](https://coawp.com/go/065cc9c1-da84-49ba-b524-5851b878f611?from=github-us-engineering) |
 | ↳ | Analog Design Eng – Power, Intern | Dallas, TX | — | Nov 13 | [Apply ↗](https://coawp.com/go/ec784ed1-4eb4-49df-947f-a35fe4104f07?from=github-us-engineering) |
