@@ -2,7 +2,7 @@
 
 # US Engineering Internships 2027
 
-**1,130 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,129 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -13,7 +13,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>1,130 open roles</sub>
+<sub>1,129 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -494,7 +494,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **ContiTech** | Product and Process Industrialization, Intern | Auburn, IN | — | Nov 4 | [Apply ↗](https://coawp.com/go/10e43ff4-333f-4f2c-bdb9-e1038f6af969?from=github-us-engineering) |
 | **SharkNinja** | Product Integrity, Co-op | Needham, MA | Spring 2027<br><sub>6 months</sub> | Nov 4 | [Apply ↗](https://coawp.com/go/2844946a-c671-4d48-81b4-01dfb7a0478e?from=github-us-engineering) |
 | **WSP** | Structural Engineering, Intern | New York City, NY<br>Valhalla, NY | Summer 2027 | Nov 4 | [Apply ↗](https://coawp.com/go/3451df4f-cf5a-447e-8645-6f3c2a8ed8aa?from=github-us-engineering) |
-| **Texas Instruments** | Digital Design Verification Engineering, Intern | Santa Clara, CA | — | Nov 4 | [Apply ↗](https://coawp.com/go/5dbbd360-0e55-4956-92c5-6e911fe3555c?from=github-us-engineering) |
 | **SharkNinja** | Mechanical Engineering – Wearable/​Biomedical Devices, Co-op | Needham, MA | Spring 2027<br><sub>6 months</sub> | Nov 4 | [Apply ↗](https://coawp.com/go/7822d08b-6a27-490e-9007-181af2eaf8ab?from=github-us-engineering) |
 | **WSP** | Civil Engineering, Intern | Tempe, AZ | Summer 2027 | Nov 4 | [Apply ↗](https://coawp.com/go/f0115f20-bd36-4fc6-91bf-d24647ddd70c?from=github-us-engineering) |
 | ↳ | Structural Engineering, Intern | Boston, MA | Summer 2027<br><sub>3 months</sub> | Nov 4 | [Apply ↗](https://coawp.com/go/07695c93-43ea-447d-92b1-9bcaf8fd5cbc?from=github-us-engineering) |
