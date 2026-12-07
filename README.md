@@ -17,6 +17,10 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Black & Veatch** | Civil Engineer – Water, Intern | Tualatin, OR | — | Dec 6 | [Apply ↗](https://coawp.com/go/61b34758-7f09-4687-8373-6a1aa0e66b43?from=github-us-engineering) |
+| ↳ | Civil Engineer – Water, Intern | Phoenix, AZ | — | Dec 6 | [Apply ↗](https://coawp.com/go/c522673d-35db-4966-8e86-92555edffdb8?from=github-us-engineering) |
+| ↳ | Civil Engineer – Water, Intern | Tampa, FL | — | Dec 6 | [Apply ↗](https://coawp.com/go/af1c9e72-54be-419a-a2b1-0d23fe6eac02?from=github-us-engineering) |
+| ↳ | Civil Engineer – Water, Intern | Blue Ash, OH | — | Dec 6 | [Apply ↗](https://coawp.com/go/03f97645-8957-403b-ac05-fd77f10fa3ca?from=github-us-engineering) |
 | **AECOM** | Civil Engineering, Intern | New Orleans, LA<br><sub>Hybrid</sub> | — | Dec 4 | [Apply ↗](https://coawp.com/go/a370a315-1157-4e70-aef8-f0537c700243?from=github-us-engineering) |
 | **Nabors** | Forward Deployed Engineering, Intern | Houston, TX | — | Dec 4 | [Apply ↗](https://coawp.com/go/49ed6622-159d-4322-8c22-7bb983b334f0?from=github-us-engineering) |
 | **WSP** | Construction Engineering, Intern | West Palm Beach, FL | Summer 2027<br><sub>3 months</sub> | Dec 4 | [Apply ↗](https://coawp.com/go/9a2e9944-0975-4c8b-af3b-23a697be2d38?from=github-us-engineering) |
@@ -443,11 +447,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Westinghouse Electric** | Commissioning Support, Intern | Rock Hill, SC | — | Nov 8 | [Apply ↗](https://coawp.com/go/4903fb27-af8f-4398-9b5a-57e744ae7f3c?from=github-us-engineering) |
 | **Amrize (Lafarge Canada)** | AGG Project Engineering, Intern | Plano, TX | Summer 2027 | Nov 8 | [Apply ↗](https://coawp.com/go/1e8b4a7d-00f1-4914-a9a9-3087e8331fb4?from=github-us-engineering) |
 | **Kiewit** | Finance Analyst, Intern | Grapevine, TX | Summer 2027<br><sub>4 months</sub> | Nov 8 | [Apply ↗](https://coawp.com/go/e951cfb9-0d3a-47db-ba0f-108312271274?from=github-us-engineering) |
-| **Black & Veatch** | Civil Engineer – Water, Intern | Tualatin, OR | — | Nov 7 | [Apply ↗](https://coawp.com/go/61b34758-7f09-4687-8373-6a1aa0e66b43?from=github-us-engineering) |
-| ↳ | Civil Engineer – Water, Intern | Phoenix, AZ | — | Nov 7 | [Apply ↗](https://coawp.com/go/c522673d-35db-4966-8e86-92555edffdb8?from=github-us-engineering) |
-| ↳ | Civil Engineer – Water, Intern | Tampa, FL | — | Nov 7 | [Apply ↗](https://coawp.com/go/af1c9e72-54be-419a-a2b1-0d23fe6eac02?from=github-us-engineering) |
-| ↳ | Civil Engineer – Water, Intern | Blue Ash, OH | — | Nov 7 | [Apply ↗](https://coawp.com/go/03f97645-8957-403b-ac05-fd77f10fa3ca?from=github-us-engineering) |
-| **Kiewit** | Field /​ Office Engineer, Intern | Westlake, TX | Summer 2027<br><sub>4 months</sub> | Nov 7 | [Apply ↗](https://coawp.com/go/02f2f333-a3a9-4bbe-8ed5-b4946af02bd3?from=github-us-engineering) |
+| ↳ | Field /​ Office Engineer, Intern | Westlake, TX | Summer 2027<br><sub>4 months</sub> | Nov 7 | [Apply ↗](https://coawp.com/go/02f2f333-a3a9-4bbe-8ed5-b4946af02bd3?from=github-us-engineering) |
 | **PCL Construction** | Estimating, Intern | Long Beach, CA | 4 months | Nov 7 | [Apply ↗](https://coawp.com/go/fc2dae71-c493-4023-9f96-4cd6628324e0?from=github-us-engineering) |
 | ↳ | Estimating, Intern | Phoenix, AZ | 4 months | Nov 7 | [Apply ↗](https://coawp.com/go/a62c474f-8e6e-4a8d-aedd-6f61c27c012c?from=github-us-engineering) |
 | ↳ | Field Engineer, Intern | Arizona | 4 months | Nov 7 | [Apply ↗](https://coawp.com/go/327da68e-8f32-447c-8409-ca9525968de1?from=github-us-engineering) |
