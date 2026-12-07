@@ -2,7 +2,7 @@
 
 # US Engineering Internships 2027
 
-**1,132 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,130 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -13,7 +13,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>1,132 open roles</sub>
+<sub>1,130 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -967,7 +967,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **AECOM** | Highway Engineering, Intern | Morgantown, WV<br><sub>Hybrid</sub> | Spring, Summer 2027 | Sep 16 | [Apply ↗](https://coawp.com/go/65148729-2bbb-4b4b-a899-e150586ac59c?from=github-us-engineering) |
 | **WSP** | Structural Engineering, Intern | Los Angeles, CA | Summer 2027 | Sep 16 | [Apply ↗](https://coawp.com/go/4f7fbb7f-8349-43f6-8b3d-c7f22f2968a6?from=github-us-engineering) |
 | **AECOM** | Civil Engineering, Intern | Des Moines, IA | Summer 2027 | Sep 16 | [Apply ↗](https://coawp.com/go/35b52b26-8f9b-430a-a1d1-94492b35d7a6?from=github-us-engineering) |
-| **AspenTech** | Project Engineering – Digital Grid Management, Intern | Medina, MN | Summer 2027 | Sep 15 | [Apply ↗](https://coawp.com/go/b55ff2a1-8961-47c5-b6b3-62fd90343db6?from=github-us-engineering) |
 | **GHD** | Civil Engineering – Water, Intern | Atlanta, GA | — | Sep 15 | [Apply ↗](https://coawp.com/go/4cc69774-b3c1-4fa9-afc2-f36fedbd3b60?from=github-us-engineering) |
 | **Texas Instruments** | Systems Engineering – A&D, Intern | Dallas, TX | — | Sep 15 | [Apply ↗](https://coawp.com/go/ebda4410-b038-4e48-b7b3-f8dc03953698?from=github-us-engineering) |
 | **Stantec** | Transportation Engineering – Infrastructure, Intern | Austin, TX | Summer 2027 | Sep 15 | [Apply ↗](https://coawp.com/go/4cbe808e-7d6d-4d3a-910f-fe9b8b7afb49?from=github-us-engineering) |
@@ -977,7 +976,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Wabtec** | Field Services, Intern | Pennsylvania | Summer 2027 | Sep 15 | [Apply ↗](https://coawp.com/go/843b6566-7fd4-439f-80c0-51412439534a?from=github-us-engineering) |
 | **Novelis** | Automation Engineer, Intern | Uhrichsville, OH | — | Sep 15 | [Apply ↗](https://coawp.com/go/2999e765-e019-45c9-a088-17ed2b793290?from=github-us-engineering) |
 | ↳ | Electrical Engineer, Intern | Uhrichsville, OH | — | Sep 15 | [Apply ↗](https://coawp.com/go/15fa9df7-60bb-4d54-9cd1-cfdd66f5e1bf?from=github-us-engineering) |
-| **AspenTech** | Power System Engineering – Digital Grid Management, Intern | Medina, MN | Summer 2027 | Sep 14 | [Apply ↗](https://coawp.com/go/2d543cfc-96c2-4a3b-bb44-729c30a292e2?from=github-us-engineering) |
 | **Bombardier** | Flight Sciences Engineering, Intern | Wichita, KS | — | Sep 14 | [Apply ↗](https://coawp.com/go/0f8bbadf-c42e-40f9-94f7-887c945aa6ce?from=github-us-engineering) |
 | **RE/​SPEC** | Engineering – Civil, Geotechnical, Geomatics/​Survey, Intern | Anchorage, AK | Summer 2027 | Sep 14 | [Apply ↗](https://coawp.com/go/354dee3b-78c5-49c3-9417-7411bcc57240?from=github-us-engineering) |
 | ↳ | Engineering (Civil), Intern | Anchorage, AK | — | Sep 14 | [Apply ↗](https://coawp.com/go/9018c46f-da1b-4c50-91ce-ecfcc7787f6b?from=github-us-engineering) |
