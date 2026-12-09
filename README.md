@@ -2,7 +2,7 @@
 
 # US Engineering Internships 2027
 
-**1,006 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,005 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Dallas, Houston, San Jose, Columbus and Phoenix. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -15,7 +15,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>1,006 open roles</sub>
+<sub>1,005 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -542,7 +542,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Plant, Co-op | Fort Mill, SC | Fall 2027 | Oct 23 | [Apply ↗](https://coawp.com/go/fab56672-50ac-4d3a-b103-6e17dfab19bd?from=github-us-engineering) |
 | ↳ | Plant, Co-op | Fort Mill, SC | Spring 2027 | Oct 23 | [Apply ↗](https://coawp.com/go/5d381294-7e35-4db3-84c8-e977ac42ffaf?from=github-us-engineering) |
 | **WSP** | Electrical Engineering – Substation, Intern | New Jersey<br>Mount Laurel, NJ | Summer 2027 | Oct 23 | [Apply ↗](https://coawp.com/go/d9163512-d207-4683-9f63-35a817b15c0f?from=github-us-engineering) |
-| **onsemi** | Validation Engineering, Intern | Nampa, ID | Spring 2027 | Oct 23 | [Apply ↗](https://coawp.com/go/50d72779-f910-40ab-942e-f542a8ef9605?from=github-us-engineering) |
 | **Syngenta** | Maintenance Engineering, Co-op | Saint Gabriel, LA | Summer 2027<br><sub>14 months</sub> | Oct 23 | [Apply ↗](https://coawp.com/go/30d5a4cd-09bb-4555-9377-3faab191f103?from=github-us-engineering) |
 | **GHD** | Civil Engineering, Intern | San Luis Obispo, CA | — | Oct 23 | [Apply ↗](https://coawp.com/go/31a39472-aa89-40ca-b998-c1ed6552c122?from=github-us-engineering) |
 | **Ensign Energy Services** | Drilling Field Operations Program, Intern | San Antonio, TX<br>Odessa, TX<br><sub>+3 more</sub> | Summer 2027 | Oct 23 | [Apply ↗](https://coawp.com/go/e19039cf-667a-489c-9546-2e58572f37b5?from=github-us-engineering) |
