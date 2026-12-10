@@ -2,7 +2,7 @@
 
 # US Engineering Internships 2027
 
-**1,056 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,059 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Dallas, Houston, San Jose, Columbus and Phoenix. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -15,19 +15,21 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>The newest 1,022 of 1,056</sub>
+<sub>The newest 1,022 of 1,059</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **WSP** | Electrical Engineering – Substation, Intern | Mount Laurel, NJ | Winter, Spring 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/714eeab3-2745-4e24-9417-cab1e9aa077c?from=github-us-engineering) |
+| **Veolia** | Engineering, Intern | West Orange, TX | Spring 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/5ce04d72-6383-4627-ba2b-f2be489e0955?from=github-us-engineering) |
 | **Texas Instruments** | Digital Failure Analysis, Intern | Lehi, UT | — | Dec 10 | [Apply ↗](https://coawp.com/go/12e9a656-ec7c-4692-97f6-c11d97c3d5a6?from=github-us-engineering) |
 | **AECOM** | Construction, Intern | Philadelphia, PA | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/1ea53a72-623e-4a90-9265-33ac19eb9d8c?from=github-us-engineering) |
+| ↳ | Structural Dam Safety Engineer, Intern | Germantown, MD<br><sub>Hybrid</sub> | — | Dec 10 | [Apply ↗](https://coawp.com/go/ae5e139d-32ec-4511-9452-1ef03b3bfc38?from=github-us-engineering) |
 | **Texas Instruments** | Analog IC Design (AI/​ML) Engineering, Intern | Dallas, TX | — | Dec 10 | [Apply ↗](https://coawp.com/go/ba83d4cb-8791-4bcf-9740-f012e7f4b2db?from=github-us-engineering) |
 | **Cummins** | Chemical Systems, Intern | Columbus, IN<br><sub>Hybrid</sub> | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/9dfdbaca-d027-4068-85f5-200c0c52cbb0?from=github-us-engineering) |
 | **Egis Canada** | Construction Inspector, Intern | Chicago, IL | — | Dec 10 | [Apply ↗](https://coawp.com/go/22b8959c-c33f-4d4a-b128-2dd8762baad3?from=github-us-engineering) |
 | **AMETEK** | FPGA Engineering, Intern | San Diego, CA | 12 months | Dec 9 | [Apply ↗](https://coawp.com/go/b156b195-923c-4604-b506-1943e1b4fc79?from=github-us-engineering) |
 | **Black & Veatch** | Civil Engineer – Water, Intern | Charleston, SC | — | Dec 9 | [Apply ↗](https://coawp.com/go/fc9018a4-f388-4a8d-accf-004f2a124bd3?from=github-us-engineering) |
 | ↳ | Structural Engineer – Transmission Line, Intern | Bloomington, MN | — | Dec 9 | [Apply ↗](https://coawp.com/go/edd3d7d0-91f0-4dee-9860-f73e8c8808d3?from=github-us-engineering) |
-| **Domtar** | Mechanical Entry Level Engineer, Intern | Hawesville, KY | — | Dec 9 | [Apply ↗](https://coawp.com/go/994f1431-6bb0-40d7-bacf-2996ab028c69?from=github-us-engineering) |
 | **Hatch** | Controls & Automation Engineering, Intern | Pittsburgh, PA | — | Dec 9 | [Apply ↗](https://coawp.com/go/1b435027-7d31-4d97-8cd0-db64a52f7bad?from=github-us-engineering) |
 | ↳ | Electrical Engineering, Intern | Pittsburgh, PA | — | Dec 9 | [Apply ↗](https://coawp.com/go/7b6cd44a-82d2-416e-8428-0b7edc750f7c?from=github-us-engineering) |
 | ↳ | Electrical Engineering, Intern | Tampa, FL | — | Dec 9 | [Apply ↗](https://coawp.com/go/90c2753c-8587-45ef-9c50-09d878c65def?from=github-us-engineering) |
@@ -37,10 +39,12 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Mechanical/​Piping Engineering, Intern | Pittsburgh, PA | — | Dec 9 | [Apply ↗](https://coawp.com/go/d2363b95-40e3-46d5-a941-d7a87e3b2013?from=github-us-engineering) |
 | ↳ | Site/​Civil Engineering, Intern | Pittsburgh, PA | — | Dec 9 | [Apply ↗](https://coawp.com/go/d0d69b9f-7b99-4f50-8f06-fbd5d573e772?from=github-us-engineering) |
 | ↳ | Thermal Power Engineering, Intern | Tampa, FL | — | Dec 9 | [Apply ↗](https://coawp.com/go/6868132e-9806-4fcb-b6a5-648d1b059d0e?from=github-us-engineering) |
+| **John Deere** | Engine Performance Analyst, Student | Waterloo, IA | — | Dec 9 | [Apply ↗](https://coawp.com/go/87cf874f-6130-4296-80c6-2950545e9924?from=github-us-engineering) |
 | **Kiewit** | Safety – Buildings, Intern | Omaha, NE | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/d6be104e-1498-4801-a198-19f3d8d0f60b?from=github-us-engineering) |
 | ↳ | Safety – Infrastructure West, Intern | Lenexa, KS | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/b36aa22c-934b-4944-a3c6-d035cad67525?from=github-us-engineering) |
 | ↳ | Safety – Power, Intern | Lenexa, KS | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/edccc334-e4d0-46cc-9b75-d7dd9cc1e70b?from=github-us-engineering) |
 | **PCL Construction** | Field Engineer, Intern | Fargo, ND | Summer 2027<br><sub>4 months</sub> | Dec 9 | [Apply ↗](https://coawp.com/go/1c1015c3-582e-4590-8446-42fb58962d8d?from=github-us-engineering) |
+| **Westinghouse Electric** | Field Services Engineering, Intern | Pennsylvania | Summer 2027<br><sub>4 months</sub> | Dec 9 | [Apply ↗](https://coawp.com/go/9ee35ccb-f223-479b-9e27-ba82e1ae46f8?from=github-us-engineering) |
 | **Carlisle Companies** | Building Energy Modeling and Building Science, Intern | Carlisle, PA | — | Dec 9 | [Apply ↗](https://coawp.com/go/83400e7b-7bbd-4abc-aaea-749fbe063250?from=github-us-engineering) |
 | **Lightmatter** | Laser Development, Intern | Mountain View, CA | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/3a1aad81-236b-4068-8d06-8ef853bc39ba?from=github-us-engineering) |
 | **Renesas Electronics** | Reliability Stress Lab Engineering, Intern | Palm Bay, FL | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/61dec931-dd68-48ec-93c8-bc7837bed8cc?from=github-us-engineering) |
@@ -69,7 +73,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **AECOM** | Electrical, Intern | Houston, TX<br><sub>Hybrid</sub> | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/2091e9f4-b3e1-4e66-a13c-952402c2cee7?from=github-us-engineering) |
 | ↳ | Electrical, Intern | Dallas, TX<br><sub>Hybrid</sub> | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/efc6f9ad-99f1-43cc-9e22-0b1894d26b1f?from=github-us-engineering) |
 | **Howmet Aerospace** | Manufacturing Engineering, Co-op | Barberton, OH | Spring 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/7039167a-f62b-4a8e-a0ad-fc8f448db19c?from=github-us-engineering) |
-| **Veolia** | Project Engineering, Intern | Minnetonka, MN | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/35f15afb-b347-4b2a-957a-5525c0436ce6?from=github-us-engineering) |
 | **WSP** | Structural Engineering, Co-op | Boston, MA<br>North Providence, RI | Winter, Spring 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/61a2ef51-96ed-4276-b679-06aa9122dfe7?from=github-us-engineering) |
 | **AECOM** | Opportunities – Hiring Event, Intern | Coral Gables, FL | Spring, Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/957183cf-d174-4a68-9bdb-17b687aad6f1?from=github-us-engineering) |
 | **WSP** | Environmental Planning, Intern | Honolulu, HI | Summer 2027<br><sub>3 months</sub> | Dec 8 | [Apply ↗](https://coawp.com/go/4d40efe0-791b-4e81-a6b6-e0e49991a866?from=github-us-engineering) |
@@ -331,7 +334,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Rockwell Automation** | Mechatronics & Electromagnetics, Intern | Mequon, WI | — | Nov 22 | [Apply ↗](https://coawp.com/go/3dbb283e-fb77-4df5-8213-e25cc6d3a717?from=github-us-engineering) |
 | **Schaeffler** | Engineering, Co-op | Wooster, OH | Spring 2027 | Nov 22 | [Apply ↗](https://coawp.com/go/0f27e89e-7a5f-48e4-9f3e-ede08ed529a2?from=github-us-engineering) |
 | **Black & Veatch** | Civil Engineer – Water, Intern | Oklahoma City, OK | — | Nov 21 | [Apply ↗](https://coawp.com/go/d4aab329-b30a-4f08-b5d7-1659ce67f529?from=github-us-engineering) |
-| **Hubbell** | Manufacturing Engineer, Co-op | Leeds, AL | 5 months | Nov 21 | [Apply ↗](https://coawp.com/go/6f3be4b0-3381-4dc9-8a64-a01b3849da09?from=github-us-engineering) |
+| **Kiewit** | Field/​Office Engineer, Intern | Costa Mesa, CA | Summer 2027<br><sub>4 months</sub> | Nov 21 | [Apply ↗](https://coawp.com/go/12323387-6beb-4c70-9409-d8e278cb78bf?from=github-us-engineering) |
 | **AMETEK** | Electrical Engineering, Intern | Kent, OH | Spring 2027 | Nov 20 | [Apply ↗](https://coawp.com/go/01962718-59ef-4ee5-aafc-e03024b3c3b4?from=github-us-engineering) |
 | ↳ | Electrical Engineering, Intern | Kent, OH | Summer 2027 | Nov 20 | [Apply ↗](https://coawp.com/go/ee2b2d8a-e03e-409e-9ed0-ad83f94c543f?from=github-us-engineering) |
 | ↳ | Engineering, Intern | Pennsylvania | — | Nov 20 | [Apply ↗](https://coawp.com/go/a63ed44c-dc81-432b-b760-8215ad853df3?from=github-us-engineering) |
@@ -380,8 +383,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Acuity Brands** | Electrical Engineer, Intern | Decatur, GA | — | Nov 17 | [Apply ↗](https://coawp.com/go/a0172efc-4a97-4355-830f-69f8bfc2c53b?from=github-us-engineering) |
 | **AMETEK** | Engineering, Intern | Dayton, OH | Summer 2027 | Nov 17 | [Apply ↗](https://coawp.com/go/7b90c5d8-ca40-457f-a269-1ea66add4f46?from=github-us-engineering) |
 | ↳ | Engineering, Intern | Pierceton, IN | Summer 2027 | Nov 17 | [Apply ↗](https://coawp.com/go/81dd93c9-0c1b-45c9-b0ef-4dc6c27ba065?from=github-us-engineering) |
-| **Hubbell** | Engineering – Manufacturing, Intern | Iron Mountain, MI | Summer 2027 | Nov 17 | [Apply ↗](https://coawp.com/go/99c46f07-bc4a-46f8-b419-c009a94baa75?from=github-us-engineering) |
-| ↳ | Engineering, Co-op | Centralia, MO | Summer 2027<br><sub>8 months</sub> | Nov 17 | [Apply ↗](https://coawp.com/go/22e9f6fc-ef8f-4922-815f-b858eb13b861?from=github-us-engineering) |
+| **Hubbell** | Engineering, Co-op | Centralia, MO | Summer 2027<br><sub>8 months</sub> | Nov 17 | [Apply ↗](https://coawp.com/go/22e9f6fc-ef8f-4922-815f-b858eb13b861?from=github-us-engineering) |
 | **John Deere** | ME Support, Student | Thibodaux, LA | — | Nov 17 | [Apply ↗](https://coawp.com/go/17a18361-9f1c-431d-ac5e-61d07154266d?from=github-us-engineering) |
 | **PCL Construction** | Virtual Construction, Intern | Denver, CO | 3 months | Nov 17 | [Apply ↗](https://coawp.com/go/4b2cf410-5beb-4665-b259-b1ca5d1f3d25?from=github-us-engineering) |
 | **Schaeffler** | Engineering – Battery Plant, Co-op | Wooster, OH | Spring 2027 | Nov 17 | [Apply ↗](https://coawp.com/go/4aebc6c7-975d-423b-9e5c-fa5071c20c86?from=github-us-engineering) |
@@ -538,6 +540,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **CNH Industrial** | Plant Quality Manufacturing Engineering, Intern | Grand Island, NE | 4 months | Nov 1 | [Apply ↗](https://coawp.com/go/57915479-2641-4e45-9342-70084d920ee1?from=github-us-engineering) |
 | **Schaeffler** | Engineering, Co-op | Wooster, OH | Summer 2027 | Oct 31 | [Apply ↗](https://coawp.com/go/fe66f81b-3c68-49ad-97e3-d9e7c3db4946?from=github-us-engineering) |
 | **John Deere** | Industrial Engineer, Student | Waterloo, IA | — | Oct 31 | [Apply ↗](https://coawp.com/go/abc4e73a-b48d-4be7-b1b2-3b0043f8c208?from=github-us-engineering) |
+| **Kiewit** | Fire Sprinkler Design, Intern | Omaha, NE | — | Oct 31 | [Apply ↗](https://coawp.com/go/410a14d4-f65a-41ea-9a0a-9731c4a1c868?from=github-us-engineering) |
 | **WSP** | Electrical Engineering, Intern | Milwaukee, WI | Summer 2027 | Oct 30 | [Apply ↗](https://coawp.com/go/d700e030-e371-41a8-8fc9-3a6ec7c325d5?from=github-us-engineering) |
 | ↳ | Civil Engineering, Intern | Charlotte, NC | Summer 2027<br><sub>3 months</sub> | Oct 30 | [Apply ↗](https://coawp.com/go/ecb145a5-c78b-43c3-9b90-aef3e644d51d?from=github-us-engineering) |
 | **Stantec** | Water Resources – Environmental Services, Co-op | Richmond, VA | Summer 2027 | Oct 30 | [Apply ↗](https://coawp.com/go/189d5503-4651-4d9c-8393-533537856b7f?from=github-us-engineering) |
@@ -1038,13 +1041,10 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Stantec** | Civil Engineering – Water, Intern | Houston, TX | Summer 2027 | Sep 1 | [Apply ↗](https://coawp.com/go/2c10d0b5-681d-46e0-b687-bbbf83f3b315?from=github-us-engineering) |
 | **Honeywell Aerospace** | URDP – HSE Engineering, Intern | United States | Summer 2027 | Aug 31 | [Apply ↗](https://coawp.com/go/eb3d9f90-6eca-4a66-b2e9-13827c7e51a8?from=github-us-engineering) |
 | ↳ | Manufacturing & Industrial Engineering, Intern | United States | Summer 2027 | Aug 31 | [Apply ↗](https://coawp.com/go/475856d4-7f7e-4202-a188-e3c22773f843?from=github-us-engineering) |
-| **WSP** | Civil/​Structural Engineering – Substation, Intern | Billings, MT<br>Overland Park, KS<br><sub>+1 more</sub> | Summer 2027 | Aug 31 | [Apply ↗](https://coawp.com/go/ad80d103-fb35-434a-8d15-cce534057af4?from=github-us-engineering) |
-| **Honeywell Aerospace** | Manufacturing & Industrial Engineering, Intern | United States | Summer 2027 | Aug 31 | [Apply ↗](https://coawp.com/go/15ef9f56-f5d6-460a-8f39-36ffd7c62161?from=github-us-engineering) |
-| ↳ | R&D, Intern | United States | Summer 2027 | Aug 31 | [Apply ↗](https://coawp.com/go/ed9edbd3-4816-45f4-bf23-1639ce3e263a?from=github-us-engineering) |
 
 <p align="right"><sub><a href="#us-engineering-internships-2027">Back to top</a></sub></p>
 
-**[View 34 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
+**[View 37 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
 
 ## Questions
 
