@@ -19,6 +19,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Honeywell Aerospace** | High School – Engineering, Intern | Redmond, WA | — | Dec 11 | [Apply ↗](https://coawp.com/go/d31bcb7d-1c96-4bc3-ae3c-f351783a9932?from=github-us-engineering) |
 | **AECOM** | Rail Engineering, Intern | Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/d586f754-b8de-4715-8254-e83488916b7d?from=github-us-engineering) |
 | ↳ | Civil Engineering, Intern | Grand Rapids, MI | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/c4301ab2-1e71-4c18-91e1-42e9cb0ce86f?from=github-us-engineering) |
 | **WSP** | Water Resources Engineering, Intern | Baltimore, MD | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/b22ffed3-d45f-41a7-9fc1-7000e25091cb?from=github-us-engineering) |
@@ -669,7 +670,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Arcadis** | Roadway Transportation, Intern | Jacksonville, FL<br>Tampa, FL<br><sub>Hybrid</sub> | — | Oct 22 | [Apply ↗](https://coawp.com/go/949a6dfa-7d57-4e87-9554-ff6d8d281242?from=github-us-engineering) |
 | **AbbVie** | Validation Engineering, Co-op | Worcester, MA<br><sub>Hybrid</sub> | Winter 2027<br><sub>6 months</sub> | Oct 22 | [Apply ↗](https://coawp.com/go/ed291cb4-6556-46cb-8fef-df34bd9cecbb?from=github-us-engineering) |
 | ↳ | Mechanical Reliability, Co-op | Worcester, MA | Summer 2027<br><sub>6 months</sub> | Oct 22 | [Apply ↗](https://coawp.com/go/94231f4f-cb21-4f3a-b3c6-0d9c494c7d24?from=github-us-engineering) |
-| ↳ | Mechanical Reliability, Co-op | Worcester, MA | Winter 2027<br><sub>6 months</sub> | Oct 22 | [Apply ↗](https://coawp.com/go/ae14b442-b27a-4032-b257-ca9ffdb7334e?from=github-us-engineering) |
 | **DoorDash** | Mechanical Engineering – Labs, Intern | Oakland, CA | Summer 2027 | Oct 22 | [Apply ↗](https://coawp.com/go/8de20dd7-16f8-41a2-b3c2-b35a4c1485f5?from=github-us-engineering) |
 | **Cummins** | Manufacturing, Intern | Columbus, IN<br><sub>Hybrid</sub> | Summer 2027 | Oct 22 | [Apply ↗](https://coawp.com/go/2fe006ed-2a22-4664-9e7a-b501d163b821?from=github-us-engineering) |
 | **WSP** | Structural Engineering, Intern | San Diego, CA | Summer 2027 | Oct 22 | [Apply ↗](https://coawp.com/go/50ae9d32-21a2-490e-aec4-e081dbd63171?from=github-us-engineering) |
