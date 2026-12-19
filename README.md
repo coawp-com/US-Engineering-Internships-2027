@@ -2,7 +2,7 @@
 
 # US Engineering Internships 2027
 
-**1,970 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,958 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Austin, San Jose, Houston, Dallas and New York City. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -15,7 +15,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>The newest 1,043 of 1,970</sub>
+<sub>The newest 1,043 of 1,958</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -908,7 +908,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Electrical Design – Energy & Industrial, Intern | Chicago, IL | Summer 2027 | Nov 25 | [Apply ↗](https://coawp.com/go/5ee24893-8433-4b5b-93e6-f79497f9e8f3?from=github-us-engineering) |
 | **Walter P Moore** | Structural, Intern | Houston, TX | — | Nov 25 | [Apply ↗](https://coawp.com/go/d764c562-54a9-4994-b4d4-1bc2e1633375?from=github-us-engineering) |
 | ↳ | Structural, Intern | Los Angeles, CA | — | Nov 25 | [Apply ↗](https://coawp.com/go/ff50114c-7f46-48ac-9076-b21e83423322?from=github-us-engineering) |
-| **NBCUniversal** | Mechanical Engineering – Technical Services, Intern | Universal City, CA | Summer 2027 | Nov 24 | [Apply ↗](https://coawp.com/go/8eaf9763-226e-4f9e-a3fb-892c96268e92?from=github-us-engineering) |
 | **Acuity Brands** | Engineering – Labs, Intern | Decatur, GA | — | Nov 24 | [Apply ↗](https://coawp.com/go/991c5f8d-8eef-44eb-a605-0bc14fe067df?from=github-us-engineering) |
 | **Busek** | Engineering, Co-op | Natick, MA | 6 months | Nov 24 | [Apply ↗](https://coawp.com/go/7a8611f7-80a4-4dc1-a8f7-ec2ab7f31509?from=github-us-engineering) |
 | **Co-Mo Electric Cooperative** | Fiber Optic, Intern | Tipton, MO | — | Nov 24 | [Apply ↗](https://coawp.com/go/02648b98-73cd-401e-9de5-1cb834cad677?from=github-us-engineering) |
@@ -1062,10 +1061,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **WSP** | Civil Engineering, Intern | Cincinnati, OH | Summer 2027 | Nov 19 | [Apply ↗](https://coawp.com/go/12223151-4f08-4fd6-8e84-52c29506ddc7?from=github-us-engineering) |
 | ↳ | Civil Engineering, Intern | Onalaska, WI | Summer 2027 | Nov 19 | [Apply ↗](https://coawp.com/go/9e16adbd-7456-4105-9143-08c794915cb8?from=github-us-engineering) |
 | **Samsung Research America** | Memory Subsystem – SoC Architecture, Intern | Mountain View, CA | Spring 2027 | Nov 19 | [Apply ↗](https://coawp.com/go/4f8d609b-2803-42bc-98c7-a0f0413d0d6f?from=github-us-engineering) |
+| **UL Solutions** | R&D Engineering, Intern | Northbrook, IL | Summer 2027 | Nov 19 | [Apply ↗](https://coawp.com/go/39d44a6d-3975-46e5-b57a-c1bfadd4c139?from=github-us-engineering) |
 
 <p align="right"><sub><a href="#us-engineering-internships-2027">Back to top</a></sub></p>
 
-**[View 927 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
+**[View 915 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
 
 ## Questions
 
