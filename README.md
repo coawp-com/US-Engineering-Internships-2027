@@ -2,7 +2,7 @@
 
 # US Engineering Internships 2027
 
-**1,981 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,983 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Austin, San Jose, Houston, Dallas and New York City. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -15,7 +15,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>The newest 1,044 of 1,981</sub>
+<sub>The newest 1,044 of 1,983</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -69,6 +69,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Cushman & Wakefield** | Engineering, Intern | Boston, MA | — | Dec 17 | [Apply ↗](https://coawp.com/go/4db4c32d-0a57-4822-a0d4-37ded273edd7?from=github-us-engineering) |
 | **Firstquality** | EHS, Intern | United States | — | Dec 17 | [Apply ↗](https://coawp.com/go/d0f029b0-b7e5-410d-83ff-bad6817ff4dc?from=github-us-engineering) |
 | ↳ | Maintenance/​Reliability, Intern | Lewistown, PA | — | Dec 17 | [Apply ↗](https://coawp.com/go/af7db83d-145d-45c5-9f04-71c094fd6542?from=github-us-engineering) |
+| **Flex** | Quality Engineering, Co-op | Orangeburg, SC | Spring 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/0451c13d-9595-4005-af85-7d542159cbca?from=github-us-engineering) |
 | **FormFactor** | Semiconductor Engineering, Intern | Farmers Branch, TX | — | Dec 17 | [Apply ↗](https://coawp.com/go/d99d06f6-8135-4e5f-a7b7-b153101908c1?from=github-us-engineering) |
 | **Galvion** | Manufacturing Engineer, Intern | Newport, VT | — | Dec 17 | [Apply ↗](https://coawp.com/go/00e0b54e-e9f1-45c9-a1fe-1d983ee41d8d?from=github-us-engineering) |
 | **Halton Region** | Building Maintenance Operator, Intern | Kansas City, MO | Summer 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/ab9cd57a-d567-4c36-9dee-9574655a40ef?from=github-us-engineering) |
@@ -960,6 +961,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Acuity Brands** | Mechanical Design Engineering, Intern | Decatur, GA | — | Nov 23 | [Apply ↗](https://coawp.com/go/c71698ce-54c6-4bd4-9686-90171f86a83b?from=github-us-engineering) |
 | **Boehringer Ingelheim Canada** | Global Facilities and Engineering (GFE), Intern | Fremont, CA | 4 or 6 months | Nov 23 | [Apply ↗](https://coawp.com/go/4e09f3d8-4a35-485e-951b-ad3a31f96f39?from=github-us-engineering) |
 | **Ferrovial** | Field Engineer – Waterworks, Intern | Austin, TX<br>San Antonio, TX | — | Nov 23 | [Apply ↗](https://coawp.com/go/b4d858ec-9a15-492f-82e0-43c946ca7bb7?from=github-us-engineering) |
+| **Flowserve** | Engineering, Co-op | Corpus Christi, TX | — | Nov 23 | [Apply ↗](https://coawp.com/go/c99dd374-cdf1-4b53-98d6-17e31f8b1bf4?from=github-us-engineering) |
 | **GE Vernova** | Engineering Automation, Intern | Concord, NC | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/9b87162a-bdc2-43ec-9bc0-88ef53e52985?from=github-us-engineering) |
 | ↳ | Manufacturing Quality & Digital Work Instructions, Intern | Concord, NC | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/b8c7adae-0d1d-4139-a40b-4f1e272d9715?from=github-us-engineering) |
 | ↳ | Robotics & Manufacturing Automation, Intern | Concord, NC | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/e41a14a3-d40a-49a7-930b-b2a60835cbb4?from=github-us-engineering) |
@@ -1061,12 +1063,10 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Wendel** | Water Wastewater Engineering, Intern | Williamsville, NY | — | Nov 20 | [Apply ↗](https://coawp.com/go/dbd9b778-c057-40f2-8361-fc69f58367cc?from=github-us-engineering) |
 | **Dewberry** | Water Engineering, Intern | Rancho Cordova, CA | Summer 2027 | Nov 20 | [Apply ↗](https://coawp.com/go/704b4252-e273-425d-97f7-7b1d9510c8e3?from=github-us-engineering) |
 | **KCI Technologies** | Structural Engineer, Intern | Allentown, PA | Summer 2027 | Nov 20 | [Apply ↗](https://coawp.com/go/d0f6f405-e820-4a4d-b869-198b8ba304b9?from=github-us-engineering) |
-| **Kimley-Horn** | MEP Electrical Engineering, Intern | St. Petersburg, FL | — | Nov 20 | [Apply ↗](https://coawp.com/go/94c8e510-a8f6-44df-90be-018238776aa5?from=github-us-engineering) |
-| **Terranova** | Mechanical/​Test Engineering, Intern | Berkeley, CA | Spring 2027 | Nov 19 | [Apply ↗](https://coawp.com/go/67251dec-11ca-4af4-81d6-67e177265b71?from=github-us-engineering) |
 
 <p align="right"><sub><a href="#us-engineering-internships-2027">Back to top</a></sub></p>
 
-**[View 937 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
+**[View 939 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
 
 ## Questions
 
