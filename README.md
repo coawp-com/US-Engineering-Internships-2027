@@ -2,7 +2,7 @@
 
 # US Engineering Internships 2027
 
-**2,034 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across the US. Read straight from employers' own job boards and updated every 2 hours.
+**2,035 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Austin, San Jose, Houston, Dallas and New York City. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 8 months long.
 
@@ -15,7 +15,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>The newest 1,043 of 2,034</sub>
+<sub>The newest 1,042 of 2,035</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -342,6 +342,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Hubbell** | Engineering – PLM Transformation, Intern | Shelton, CT | Summer 2027 | Dec 13 | [Apply ↗](https://coawp.com/go/5ca8b771-5eb5-4478-9a57-61ff0d766c6e?from=github-us-engineering) |
 | ↳ | Engineering – Product Development, Intern | Solon, OH | Summer 2027 | Dec 13 | [Apply ↗](https://coawp.com/go/9f6c8319-9829-4d2d-85f0-d8a140058493?from=github-us-engineering) |
 | ↳ | Test Engineering, Intern | St. Louis, MO | Summer 2027 | Dec 13 | [Apply ↗](https://coawp.com/go/4b712c86-1ea6-4509-b522-24f166255151?from=github-us-engineering) |
+| **Ingredion** | Process Engineering – Controls, Co-op | Illinois | — | Dec 13 | [Apply ↗](https://coawp.com/go/89d7a7d5-561a-4f2a-853a-04b13b827626?from=github-us-engineering) |
 | **Lanteris Space** | Electrical Test Engineering, Intern | Palo Alto, CA | — | Dec 13 | [Apply ↗](https://coawp.com/go/7c1a492c-cce3-475e-b445-e7932cbfe7ef?from=github-us-engineering) |
 | **Leidos** | Missile Systems Engineer, Intern | Huntsville, AL | Spring, Summer 2027 | Dec 13 | [Apply ↗](https://coawp.com/go/106ce727-c480-4730-8f6d-64baa64078d7?from=github-us-engineering) |
 | **Rehlko** | Product Engineering, Intern | Kohler, WI | — | Dec 13 | [Apply ↗](https://coawp.com/go/ffa1e92b-da7b-4430-b777-b8956ce8537c?from=github-us-engineering) |
@@ -1060,12 +1061,10 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Pipeline Technician, Intern | Harrisburg, SD | — | Nov 23 | [Apply ↗](https://coawp.com/go/b2eec74e-2a2f-42f9-9942-759dd7192535?from=github-us-engineering) |
 | ↳ | Pipeline Technician, Intern | Garner, IA | — | Nov 23 | [Apply ↗](https://coawp.com/go/303b790e-8c4e-478a-bda6-06583ea02bbb?from=github-us-engineering) |
 | ↳ | Pipeline Technician, Intern | Owatonna, MN | — | Nov 23 | [Apply ↗](https://coawp.com/go/f0881d83-5418-4ce3-89e2-4d35c50caf4a?from=github-us-engineering) |
-| ↳ | Pipeline Technician, Intern | Paullina, IA | — | Nov 23 | [Apply ↗](https://coawp.com/go/ce613be4-196c-4ab8-95f9-2b4d7656b85f?from=github-us-engineering) |
-| ↳ | Pipeline Technician, Intern | South Sioux City, NE | — | Nov 23 | [Apply ↗](https://coawp.com/go/44791463-91a2-4ff5-afc2-09a9b73a5a93?from=github-us-engineering) |
 
 <p align="right"><sub><a href="#us-engineering-internships-2027">Back to top</a></sub></p>
 
-**[View 991 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
+**[View 993 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
 
 ## Questions
 
