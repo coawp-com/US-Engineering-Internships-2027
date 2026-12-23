@@ -2,7 +2,7 @@
 
 # US Engineering Internships 2027
 
-Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **2,909 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
+Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **2,907 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
 
 Top cities: Austin, San Jose, Houston, San Francisco and New York City. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 8 months long.
 
@@ -27,7 +27,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>The newest 1,155 of 2,909</sub>
+<sub>The newest 1,155 of 2,907</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -236,7 +236,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Quality Engineering, Co-op | Indiana | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/58891c7f-e6a1-4066-93dd-705e32ba76e9?from=github-us-engineering) |
 | **Draper** | Contested Environment Integration & Test, Intern | Cambridge, MA | — | Dec 16 | [Apply ↗](https://coawp.com/go/523a4165-b051-407d-9f56-89ff1ed8bcab?from=github-us-engineering) |
 | **Duke Energy** | Craft – Regulated and Renewable Energy Generation, Intern | South Carolina<br>Hartsville, SC<br><sub>+5 more</sub> | — | Dec 16 | [Apply ↗](https://coawp.com/go/ea8b2561-cb82-4347-a41e-7e395cdef343?from=github-us-engineering) |
-| **Epiroc** | Design Engineer, Intern | Iowa | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/5a2bd1b5-0857-47b9-abb2-98250dde97f0?from=github-us-engineering) |
 | **Extant Aerospace** | Test Engineering, Intern | Melbourne, FL | — | Dec 16 | [Apply ↗](https://coawp.com/go/db64e901-be16-4946-b1b9-8569652dce85?from=github-us-engineering) |
 | **Hubbell** | Engineering, Co-op | Centralia, MO | Summer 2027<br><sub>8 months</sub> | Dec 16 | [Apply ↗](https://coawp.com/go/22e9f6fc-ef8f-4922-815f-b858eb13b861?from=github-us-engineering) |
 | **John Deere** | Manufacturing and Quality Engineering, Student | Dubuque, IA | — | Dec 16 | [Apply ↗](https://coawp.com/go/264c7804-03e0-46db-885a-41a1d087bf84?from=github-us-engineering) |
@@ -918,10 +917,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Aptiv (Wind River)** | Engineering, Intern | Warren, OH | — | Nov 29 | [Apply ↗](https://coawp.com/go/c51f559f-eaa8-4dc8-ba1f-4e1549e0ddde?from=github-us-engineering) |
 | **Black & Veatch** | Structural Engineer – Water, Intern | Cary, NC | — | Nov 29 | [Apply ↗](https://coawp.com/go/6482d725-d21c-4f89-bd13-9750f8b230b4?from=github-us-engineering) |
 | **Cadence** | QTM, Intern | San Jose, CA | — | Nov 29 | [Apply ↗](https://coawp.com/go/8c6bc4dd-49c8-4088-bed1-70b3aebc9640?from=github-us-engineering) |
+| **Chemours** | Chemical Engineering, Co-op | Belle, WV | Winter 2027 | Nov 29 | [Apply ↗](https://coawp.com/go/bdcd26fc-5763-4f0d-9eca-f715e80e3494?from=github-us-engineering) |
 
 <p align="right"><sub><a href="#us-engineering-internships-2027">Back to top</a></sub></p>
 
-**[View 1,754 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
+**[View 1,752 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
 
 ## Questions
 
