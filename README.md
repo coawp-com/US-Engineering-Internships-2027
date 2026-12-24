@@ -2,13 +2,13 @@
 
 # US Engineering Internships 2027
 
-Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **2,872 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 24, 2026.
+Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **2,873 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 24, 2026.
 
 Top cities: Austin, San Jose, San Francisco, Houston and New York City. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 8 months long.
 
 ## New this week
 
-<sub>The newest 5 of 144 added in the past 7 days</sub>
+<sub>The newest 5 of 145 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -27,7 +27,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>The newest 1,156 of 2,872</sub>
+<sub>The newest 1,156 of 2,873</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -46,6 +46,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Acuity Brands** | Mechanical Design Engineering, Intern | Decatur, GA | — | Dec 22 | [Apply ↗](https://coawp.com/go/c71698ce-54c6-4bd4-9686-90171f86a83b?from=github-us-engineering) |
 | **Kiewit** | Piping Engineer, Intern | Houston, TX | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/a564f858-4da3-4994-9fbd-b9aea8ee6ee7?from=github-us-engineering) |
 | ↳ | Structural Engineer, Intern | [Houston, TX](https://coawp.com/go/b5aacb32-67c5-47b1-9968-2df2991164df?from=github-us-engineering)<br>[Lenexa, KS](https://coawp.com/go/e72839e1-0c8b-46e3-bb25-20453981243c?from=github-us-engineering)<br><sub>[+1 more posting](https://coawp.com/?near=5128581&radius=country&field=engineering&company=kiewit&q=%22Structural%20Engineer%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)</sub> | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/b5aacb32-67c5-47b1-9968-2df2991164df?from=github-us-engineering) |
+| **TRIMEDX** | Biomedical Engineering, Intern | [Los Angeles, CA](https://coawp.com/go/8cdc9888-6d26-421d-bfde-58e20ef08c78?from=github-us-engineering)<br>[Biddeford, ME](https://coawp.com/go/bd5c48e6-d925-427e-8800-6f0ec576e36c?from=github-us-engineering) | — | Dec 22 | [Apply ↗](https://coawp.com/go/8cdc9888-6d26-421d-bfde-58e20ef08c78?from=github-us-engineering) |
 | **Westinghouse Electric** | Nuclear Core Design Engineering, Intern | Cranberry Township, PA | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/53a8dcd8-5d87-463f-b1e3-9fa388fcfecd?from=github-us-engineering) |
 | **Astranis** | Avionics, Intern | San Francisco, CA | Spring 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/e2ced722-a1ea-46a7-993c-5e98afe1374e?from=github-us-engineering) |
 | **Cowboy Space** | Internship 2027 | San Carlos, CA<br>Kent, WA | Summer 2027<br><sub>3 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/9bbe1860-da9a-4fed-af4c-cb724542e3f3?from=github-us-engineering) |
@@ -918,12 +919,10 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Chemours** | Chemical Engineering, Co-op | Belle, WV | Winter 2027 | Nov 29 | [Apply ↗](https://coawp.com/go/bdcd26fc-5763-4f0d-9eca-f715e80e3494?from=github-us-engineering) |
 | **City of Charlotte** | Construction Inspection, Intern | Charlotte, NC | Summer 2027 | Nov 29 | [Apply ↗](https://coawp.com/go/512b0fdd-fc14-400b-8105-ee072efdd149?from=github-us-engineering) |
 | ↳ | Facilities Construction, Intern | Charlotte, NC | Summer 2027<br><sub>12 months</sub> | Nov 29 | [Apply ↗](https://coawp.com/go/b79dbe0e-b340-4865-b348-33b39b473789?from=github-us-engineering) |
-| **Co-Mo Electric Cooperative** | Field Engineer, Intern | Tipton, MO | — | Nov 29 | [Apply ↗](https://coawp.com/go/f4b1e5eb-3b8d-46ca-93dd-934a82a8a571?from=github-us-engineering) |
-| **Foxconn Industrial Internet** | Industrial Engineer, Intern | Sunnyvale, CA | — | Nov 29 | [Apply ↗](https://coawp.com/go/2c1c42e1-779f-4829-82d3-92eed19f1cd2?from=github-us-engineering) |
 
 <p align="right"><sub><a href="#us-engineering-internships-2027">Back to top</a></sub></p>
 
-**[View 1,716 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
+**[View 1,717 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
 
 ## Questions
 
