@@ -2,7 +2,7 @@
 
 # US Engineering Internships 2027
 
-Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,161 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
+Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,164 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
 
 Top cities: San Jose, Austin, San Francisco, Houston and New York City. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 8 months long.
 
@@ -27,7 +27,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>The newest 1,145 of 3,161</sub>
+<sub>The newest 1,145 of 3,164</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -352,6 +352,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Teledyne** | Mechanical Engineering, Intern | Miamisburg, OH | Spring 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/5e9770da-b718-41cc-a0a3-7d3849dba0d3?from=github-us-engineering) |
 | **The Andersons** | Engineering, Co-op | Maumee, OH | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/4b3fdb4c-0fae-4ba0-90a3-9cc7a91f8d34?from=github-us-engineering) |
 | **VELCO** | Operations and Energy Management System, Intern | Rutland, VT | — | Dec 16 | [Apply ↗](https://coawp.com/go/177c0694-c823-4b1c-aacd-75e351e17234?from=github-us-engineering) |
+| **Vistra** | Undergrad – Engineering, Intern | Glen Rose, TX | — | Dec 16 | [Apply ↗](https://coawp.com/go/c52a36d7-8739-4b7f-89bc-7821ac1db4bd?from=github-us-engineering) |
 | **Westinghouse Electric** | Electrical Engineer, Intern | Pennsylvania | Summer 2027<br><sub>4 months</sub> | Dec 16 | [Apply ↗](https://coawp.com/go/2d2841d2-e5c8-4f18-9e4b-12bb11c3ef0b?from=github-us-engineering) |
 | **Sundt** | Building Group – Estimating, Intern | California | — | Dec 16 | [Apply ↗](https://coawp.com/go/015f626e-6a58-4d40-b23d-7fea86c42763?from=github-us-engineering) |
 | **WSP** | Mechanical Engineering, Intern | Gainesville, FL | Spring 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/b92e7a5a-b2ab-421a-8b63-9753386a5e23?from=github-us-engineering) |
@@ -916,11 +917,10 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Zachry Group** | Civil Engineer, Intern | Charlotte, NC | — | Dec 3 | [Apply ↗](https://coawp.com/go/d6ff4190-3041-405d-bfd2-633213192fd2?from=github-us-engineering) |
 | **Sundt** | Water Wastewater Group – General, Intern | Sparks, NV | — | Dec 3 | [Apply ↗](https://coawp.com/go/d34ab1f1-af15-451d-b35f-f585017cfedc?from=github-us-engineering) |
 | **AECOM** | Civil Engineering, Intern | Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/255a9732-cb12-4db8-92c7-add3286c3593?from=github-us-engineering) |
-| **Toyota Research Institute** | Robotics – Tactile Sensing, Intern | Cambridge, MA<br><sub>Hybrid</sub> | 3 months | Dec 3 | [Apply ↗](https://coawp.com/go/8d7a6471-8acc-4a47-a3e6-63bc1b68b602?from=github-us-engineering) |
 
 <p align="right"><sub><a href="#us-engineering-internships-2027">Back to top</a></sub></p>
 
-**[View 2,016 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
+**[View 2,019 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
 
 ## Questions
 
