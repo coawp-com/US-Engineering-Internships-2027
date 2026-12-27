@@ -2,7 +2,7 @@
 
 # US Engineering Internships 2027
 
-Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,163 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
+Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,164 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
 
 Top cities: San Jose, Austin, San Francisco, Houston and New York City. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 8 months long.
 
@@ -27,7 +27,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>The newest 1,145 of 3,163</sub>
+<sub>The newest 1,144 of 3,164</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -695,6 +695,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Baxter** | Product Development Engineering, Intern | Round Lake, IL | — | Dec 8 | [Apply ↗](https://coawp.com/go/41b589f9-1f0d-4e63-b309-8b86b415b74b?from=github-us-engineering) |
 | **Berkshire Grey** | Quality, Co-op | Bedford, MA | Spring 2027<br><sub>6 months</sub> | Dec 8 | [Apply ↗](https://coawp.com/go/da6fa1ce-b39c-4468-886b-2d62fe65edce?from=github-us-engineering) |
 | **BMW Group** | Body Shop Process Planning, Intern | Greer, SC | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/3e58aa1c-d217-412f-a601-14518148e633?from=github-us-engineering) |
+| **Bristol Myers Squibb** | Radiopharmaceutical Engineering and Design, Co-op | Indianapolis, IN | Summer 2027<br><sub>7 months</sub> | Dec 8 | [Apply ↗](https://coawp.com/go/adee34a8-316b-49d5-a68c-0a80f0f2c673?from=github-us-engineering) |
 | **Carpenter Technology** | Design Engineer, Intern | Latrobe, PA | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/3ecd5fd9-9ccb-4054-8d00-7c0e3d7d47b9?from=github-us-engineering) |
 | **Crane** | Test Engineering, Intern | Lynnwood, WA | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/dc9c7cd3-bb97-4c3c-ac52-4d98fe2d672a?from=github-us-engineering) |
 | **Danaher (Cytiva, Precision NanoSystems)** | Hardware Engineer, Intern | Irvine, CA | — | Dec 8 | [Apply ↗](https://coawp.com/go/b63bfa69-c5c2-4174-8f5c-6f53710c60d9?from=github-us-engineering) |
@@ -915,12 +916,10 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Western Digital** | Electroplating & Thin-Film Materials, Intern | San Jose, CA | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/6f95d593-279b-4845-8208-9f5973d0e64b?from=github-us-engineering) |
 | **Starfish Space** | Mechanical Engineering, Intern | Tukwila, WA<br><sub>Hybrid</sub> | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/d8ba9540-ceb5-4839-a5e8-4b93ad543c4b?from=github-us-engineering) |
 | ↳ | Electrical Engineering, Intern | Tukwila, WA<br><sub>Hybrid</sub> | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/e5bc0714-27d1-40b2-a4e4-257fb0ce8afe?from=github-us-engineering) |
-| **Honeywell** | Solution Development Engineer, Co-op | Atlanta, GA | 5 or 9 months | Dec 3 | [Apply ↗](https://coawp.com/go/8ec851f4-64b5-444b-876b-f005a462e436?from=github-us-engineering) |
-| **Zachry Group** | Civil Engineer, Intern | Charlotte, NC | — | Dec 3 | [Apply ↗](https://coawp.com/go/d6ff4190-3041-405d-bfd2-633213192fd2?from=github-us-engineering) |
 
 <p align="right"><sub><a href="#us-engineering-internships-2027">Back to top</a></sub></p>
 
-**[View 2,018 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
+**[View 2,020 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
 
 ## Questions
 
