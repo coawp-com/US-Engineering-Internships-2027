@@ -2,7 +2,7 @@
 
 # US Engineering Internships 2027
 
-Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,164 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
+Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,162 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
 
 Top cities: San Jose, Austin, San Francisco, Houston and New York City. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 8 months long.
 
@@ -27,7 +27,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>The newest 1,145 of 3,164</sub>
+<sub>The newest 1,145 of 3,162</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -505,7 +505,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Ames Construction** | Heavy Civil Construction Program, Intern | Denver, CO | Summer 2027 | Dec 13 | [Apply ↗](https://coawp.com/go/bea0ce24-b461-4b1b-86f0-6bace495c0c4?from=github-us-engineering) |
 | **AMETEK** | Electrical Engineering, Intern | Franklin, MA | — | Dec 13 | [Apply ↗](https://coawp.com/go/8bd4525b-0772-4585-81df-fbd648aab1fd?from=github-us-engineering) |
 | ↳ | Mechanical Engineering, Intern | Franklin, MA | — | Dec 13 | [Apply ↗](https://coawp.com/go/763ebcec-a101-4d25-866c-20bc9666e447?from=github-us-engineering) |
-| **BD** | R&D – Biomedical or Mechanical Engineering, Intern | Franklin Lakes, NJ | Summer 2027 | Dec 13 | [Apply ↗](https://coawp.com/go/0c0bc8e3-82f3-4831-bb73-d01fb6d6fceb?from=github-us-engineering) |
 | **Black & Veatch** | Structural Engineer – Substation, Intern | [Overland Park, KS](https://coawp.com/go/36de6576-a59f-4227-b06b-846a9e9b52d5?from=github-us-engineering)<br>[Cary, NC](https://coawp.com/go/2e17a8cd-1cef-460a-b947-6b0bb8b8b12b?from=github-us-engineering)<br>[Greenwood Village, CO](https://coawp.com/go/cdfe415c-bed4-4535-9c06-e71d2456bd88?from=github-us-engineering) | — | Dec 13 | [Apply ↗](https://coawp.com/go/36de6576-a59f-4227-b06b-846a9e9b52d5?from=github-us-engineering) |
 | **BorgWarner** | Manufacturing Process Engineering, Intern | Kokomo, IN | — | Dec 13 | [Apply ↗](https://coawp.com/go/b80db586-470b-4deb-93e7-60350559f412?from=github-us-engineering) |
 | **Chevron** | Facilities Engineering – Electrical Engineering, Intern | Houston, TX<br>Bakersfield, CA<br><sub>+11 more</sub> | — | Dec 13 | [Apply ↗](https://coawp.com/go/0385aa30-37b2-4c6d-8356-f45f5bc6fd70?from=github-us-engineering) |
@@ -917,10 +916,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Zachry Group** | Civil Engineer, Intern | Charlotte, NC | — | Dec 3 | [Apply ↗](https://coawp.com/go/d6ff4190-3041-405d-bfd2-633213192fd2?from=github-us-engineering) |
 | **Sundt** | Water Wastewater Group – General, Intern | Sparks, NV | — | Dec 3 | [Apply ↗](https://coawp.com/go/d34ab1f1-af15-451d-b35f-f585017cfedc?from=github-us-engineering) |
 | **AECOM** | Civil Engineering, Intern | Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/255a9732-cb12-4db8-92c7-add3286c3593?from=github-us-engineering) |
+| **Toyota Research Institute** | Robotics – Tactile Sensing, Intern | Cambridge, MA<br><sub>Hybrid</sub> | 3 months | Dec 3 | [Apply ↗](https://coawp.com/go/8d7a6471-8acc-4a47-a3e6-63bc1b68b602?from=github-us-engineering) |
 
 <p align="right"><sub><a href="#us-engineering-internships-2027">Back to top</a></sub></p>
 
-**[View 2,019 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
+**[View 2,017 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
 
 ## Questions
 
