@@ -8,7 +8,7 @@ Top cities: San Jose, Austin, San Francisco, Houston and Los Angeles. Terms: Win
 
 ## New this week
 
-<sub>The newest 5 of 148 added in the past 7 days</sub>
+<sub>The newest 5 of 150 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -16,7 +16,7 @@ Top cities: San Jose, Austin, San Francisco, Houston and Los Angeles. Terms: Win
 | **Astera Labs** | Product Applications Engineer – Custom Silicon, Intern | San Jose, CA | 3 or 4 months | Dec 25 | [Apply ↗](https://coawp.com/go/05217d7a-309f-4f7f-9e98-4c72f56b5044?from=github-us-engineering) |
 | **Tools for Humanity** | Civil Engineer – Bureau of Bridges, Intern | New York City, NY | — | Dec 25 | [Apply ↗](https://coawp.com/go/c683b7a2-d399-4370-8992-5ca616b8ea0e?from=github-us-engineering) |
 | **Cummins** | Health, Safety & Environment, Intern | Columbus, IN<br><sub>Hybrid</sub> | 4, 6 or 12 months | Dec 24 | [Apply ↗](https://coawp.com/go/540e1525-89fd-4438-b4b9-d440b657dc60?from=github-us-engineering) |
-| **Lanteris Space** | Mechanical Engineering, Intern | San Jose, CA | — | Dec 24 | [Apply ↗](https://coawp.com/go/6ba6a842-b9de-4685-824e-18a2151d8c0a?from=github-us-engineering) |
+| **Bunge** | North America Emerging Talent Program, Intern | United States | Summer 2027 | Dec 24 | [Apply ↗](https://coawp.com/go/ddbfa105-a80b-4009-9521-078561c37a98?from=github-us-engineering) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -35,6 +35,8 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Astera Labs** | Product Applications Engineer – Custom Silicon, Intern | San Jose, CA | 3 or 4 months | Dec 25 | [Apply ↗](https://coawp.com/go/05217d7a-309f-4f7f-9e98-4c72f56b5044?from=github-us-engineering) |
 | **Tools for Humanity** | Civil Engineer – Bureau of Bridges, Intern | New York City, NY | — | Dec 25 | [Apply ↗](https://coawp.com/go/c683b7a2-d399-4370-8992-5ca616b8ea0e?from=github-us-engineering) |
 | **Cummins** | Health, Safety & Environment, Intern | Columbus, IN<br><sub>Hybrid</sub> | 4, 6 or 12 months | Dec 24 | [Apply ↗](https://coawp.com/go/540e1525-89fd-4438-b4b9-d440b657dc60?from=github-us-engineering) |
+| **Bunge** | North America Emerging Talent Program, Intern | United States | Summer 2027 | Dec 24 | [Apply ↗](https://coawp.com/go/ddbfa105-a80b-4009-9521-078561c37a98?from=github-us-engineering) |
+| ↳ | Operations Engineering, Intern | Council Bluffs, IA | Summer 2027 | Dec 24 | [Apply ↗](https://coawp.com/go/97b74710-64b7-44a0-9b21-a70bdaf17f61?from=github-us-engineering) |
 | **Lanteris Space** | Mechanical Engineering, Intern | San Jose, CA | — | Dec 24 | [Apply ↗](https://coawp.com/go/6ba6a842-b9de-4685-824e-18a2151d8c0a?from=github-us-engineering) |
 | **SOCOTEC Global** | Life Safety – Fire & Life Safety Engineering, Intern | [Coral Gables, FL](https://coawp.com/go/58d24c29-4fe0-4a5e-a739-3565d3b07178?from=github-us-engineering)<br>[Worcester, MA](https://coawp.com/go/c78d3429-d962-417a-8e34-48583d23d147?from=github-us-engineering) | — | Dec 24 | [Apply ↗](https://coawp.com/go/58d24c29-4fe0-4a5e-a739-3565d3b07178?from=github-us-engineering) |
 | ↳ | Building Envelope, Intern | [Boston, MA](https://coawp.com/go/c49a2fc8-3778-4525-b60e-36828d5f3a51?from=github-us-engineering)<br>[Fort Lauderdale, FL](https://coawp.com/go/35995dc0-23d9-4ffe-932e-f2c3dfc03874?from=github-us-engineering)<br>[New York City, NY](https://coawp.com/go/2cf487d0-95a1-435c-8c99-d45e7e9a0add?from=github-us-engineering) | — | Dec 24 | [Apply ↗](https://coawp.com/go/c49a2fc8-3778-4525-b60e-36828d5f3a51?from=github-us-engineering) |
@@ -930,8 +932,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Waste Management** | Civil Engineering /​ Environmental, Intern | Nashville, TN | — | Dec 1 | [Apply ↗](https://coawp.com/go/a70e0ad9-9dbb-424f-92b6-fe9f521e94d2?from=github-us-engineering) |
 | **ATA Engineering** | Cooperative Learning, Co-op | San Diego, CA | — | Dec 1 | [Apply ↗](https://coawp.com/go/0cba2057-9738-41cc-b51c-197a635d8b32?from=github-us-engineering) |
 | **BSA Lifestructures** | Architecture, Intern | [Austin, TX](https://coawp.com/go/4f5992ab-6710-4856-82bb-f3f8b49654d0?from=github-us-engineering)<br>[Raleigh, NC](https://coawp.com/go/1e57b44d-f3bb-4af3-b52d-714c1549dce8?from=github-us-engineering)<br>[Creve Coeur, MO](https://coawp.com/go/7969cad8-301d-443e-a2aa-dfa6559546ec?from=github-us-engineering) | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/4f5992ab-6710-4856-82bb-f3f8b49654d0?from=github-us-engineering) |
-| ↳ | Architecture, Intern | Denver, CO | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/3b86a571-c2b4-4b6c-b507-e4a6a68cdc15?from=github-us-engineering) |
-| **Williams International** | Machining, Intern | Ogden, UT | — | Dec 1 | [Apply ↗](https://coawp.com/go/ce6fa505-f228-480c-8533-41f7090fd2de?from=github-us-engineering) |
 
 <p align="right"><sub><a href="#us-engineering-internships-2027">Back to top</a></sub></p>
 
