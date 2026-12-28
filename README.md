@@ -2,13 +2,13 @@
 
 # US Engineering Internships 2027
 
-Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **2,980 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
+Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **2,981 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
 
 Top cities: San Jose, Austin, San Francisco, Houston and Los Angeles. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 8 months long.
 
 ## New this week
 
-<sub>The newest 5 of 153 added in the past 7 days</sub>
+<sub>The newest 5 of 96 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -27,7 +27,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>The newest 1,095 of 2,980</sub>
+<sub>The newest 1,095 of 2,981</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -936,7 +936,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 <p align="right"><sub><a href="#us-engineering-internships-2027">Back to top</a></sub></p>
 
-**[View 1,885 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
+**[View 1,886 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
 
 ## Questions
 
