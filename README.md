@@ -2,7 +2,7 @@
 
 # US Engineering Internships 2027
 
-Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,025 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
+Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,026 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
 
 Top cities: San Jose, Austin, San Francisco, Houston and Los Angeles. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 8 months long.
 
@@ -27,7 +27,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>The newest 1,096 of 3,025</sub>
+<sub>The newest 1,096 of 3,026</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -477,6 +477,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Manufacturing and Reliability Engineering, Co-op | Pennsylvania | — | Dec 14 | [Apply ↗](https://coawp.com/go/7710e719-dd26-40f6-83f1-7cb7bea245d2?from=github-us-engineering) |
 | **Modular Power Solutions** | Engineering, Intern | McKinney, TX | Summer 2027 | Dec 14 | [Apply ↗](https://coawp.com/go/c54c3e68-3e48-4a01-baed-d543efe1314b?from=github-us-engineering) |
 | **Motorola Solutions** | Upgrade Operations Engineering, Intern | Chicago, IL<br>Schaumburg, IL | — | Dec 14 | [Apply ↗](https://coawp.com/go/a99fdcbd-2220-4398-9a86-24ebd9207d9a?from=github-us-engineering) |
+| **Mueller Water Products** | Product Engineering, Intern | Cleveland, TN | — | Dec 14 | [Apply ↗](https://coawp.com/go/bb80a682-0003-4afd-bb82-df8f1ed4285c?from=github-us-engineering) |
 | **National Laboratory of the Rockies** | Agentic SI for Power System EMT Modeling, Intern | Golden, CO | — | Dec 14 | [Apply ↗](https://coawp.com/go/a9789dd9-df93-4ef0-a41c-9f6aa1576799?from=github-us-engineering) |
 | ↳ | Bulk Grid Monitoring and Dynamic Security Assessment, Intern | Golden, CO | — | Dec 14 | [Apply ↗](https://coawp.com/go/9c0e0397-a177-4228-9603-570624049d34?from=github-us-engineering) |
 | ↳ | Graduate – Grid Planning Modeling, Intern | Golden, CO<br>United States | 12 months | Dec 14 | [Apply ↗](https://coawp.com/go/1525eb7f-5ffe-46c0-b7e4-c4f49da602d0?from=github-us-engineering) |
@@ -928,11 +929,10 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Tactile Medical** | Quality Engineer, Intern | New Brighton, MN | — | Dec 2 | [Apply ↗](https://coawp.com/go/e8ad7ca6-ced0-4861-aef3-6646e834abab?from=github-us-engineering) |
 | **Burgess & Niple** | Mechanical Engineering, Intern | Roanoke, VA | — | Dec 2 | [Apply ↗](https://coawp.com/go/e4fac9ee-5210-4992-bb44-acc304bf60b4?from=github-us-engineering) |
 | **Diamond Foundry** | Engineering, Intern | San Francisco, CA | — | Dec 2 | [Apply ↗](https://coawp.com/go/50e6faf5-e4a4-4e62-bde6-74e2438ab5d0?from=github-us-engineering) |
-| **Tactile Medical** | Product Engineer, Intern | New Brighton, MN | — | Dec 2 | [Apply ↗](https://coawp.com/go/8e5fdabb-fe52-461d-afb6-1391c600fdeb?from=github-us-engineering) |
 
 <p align="right"><sub><a href="#us-engineering-internships-2027">Back to top</a></sub></p>
 
-**[View 1,929 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
+**[View 1,930 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
 
 ## Questions
 
