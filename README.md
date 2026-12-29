@@ -2,7 +2,7 @@
 
 # US Engineering Internships 2027
 
-Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,048 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
+Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,051 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
 
 Top cities: San Jose, Austin, San Francisco, Houston and New York City. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 8 months long.
 
@@ -27,7 +27,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>The newest 1,101 of 3,048</sub>
+<sub>The newest 1,102 of 3,051</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -863,12 +863,13 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Engineering Designer – Bridge, Intern | Tampa, FL<br>Orlando, FL<br><sub>Hybrid, +1 more</sub> | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/831e7fe8-4c9e-45d3-b261-624ca68ee84d?from=github-us-engineering) |
 | ↳ | Engineering Designer – Bridge, Intern | Atlanta, GA<br><sub>Hybrid</sub> | — | Dec 3 | [Apply ↗](https://coawp.com/go/9dcf49c8-779e-4746-98c7-7d3a7aa7442a?from=github-us-engineering) |
 | ↳ | Engineering Designer – Roads & Highways, Intern | Oakland, CA | — | Dec 3 | [Apply ↗](https://coawp.com/go/a9a62a86-3444-4230-86dd-72890423a577?from=github-us-engineering) |
-| ↳ | Engineering Designer – Water, Intern | [Chicago, IL](https://coawp.com/go/82af2443-7363-46c4-a078-b53090a20881?from=github-us-engineering)<br>[Alexandria, VA](https://coawp.com/go/f25afbc4-4e04-4bbe-bbd6-fa94df42bf28?from=github-us-engineering) | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/82af2443-7363-46c4-a078-b53090a20881?from=github-us-engineering) |
+| ↳ | Engineering Designer – Water, Intern | [Philadelphia, PA](https://coawp.com/go/2646875d-a654-4508-acf2-e5c224e2a6ae?from=github-us-engineering)<br>[Milwaukee, WI](https://coawp.com/go/6304cdfb-db83-442b-b202-ebe466114e3a?from=github-us-engineering)<br>[Chicago, IL](https://coawp.com/go/82af2443-7363-46c4-a078-b53090a20881?from=github-us-engineering)<br>[Alexandria, VA](https://coawp.com/go/f25afbc4-4e04-4bbe-bbd6-fa94df42bf28?from=github-us-engineering) | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/2646875d-a654-4508-acf2-e5c224e2a6ae?from=github-us-engineering) |
 | ↳ | Engineering Designer – Water, Intern | New York City, NY | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/fb519422-f40e-4c8b-8fe1-65d5f3e3fd6a?from=github-us-engineering) |
 | ↳ | Mechanical Engineering Designer – Baggage Handling, Intern | Irving, TX | — | Dec 3 | [Apply ↗](https://coawp.com/go/b50156b2-0833-4789-8ba9-4e39bc125bd5?from=github-us-engineering) |
 | ↳ | Mechanical Engineering Designer – Fire Protection, Intern | St. Louis, MO<br><sub>Hybrid</sub> | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/30380717-873b-4c2b-b408-9b5c832b262d?from=github-us-engineering) |
 | ↳ | Mechanical Engineering Designer, Intern | [Sherman Oaks, CA](https://coawp.com/go/755263ad-6438-4e1e-819c-db8664ac2ecb?from=github-us-engineering)<br>[St. Louis, MO](https://coawp.com/go/e9b7bf8d-62e8-460d-96f6-8e82bbb7e7ec?from=github-us-engineering)<br><sub>Hybrid</sub> | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/755263ad-6438-4e1e-819c-db8664ac2ecb?from=github-us-engineering) |
 | ↳ | Sustainability, Intern | New York City, NY | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/90a804ce-92ac-4bd7-8bbf-28b77dfd543c?from=github-us-engineering) |
+| ↳ | Technology Designer, Intern | St. Louis, MO<br><sub>Hybrid</sub> | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/56da66eb-5f42-48fb-ab2e-273ecdd8c9e3?from=github-us-engineering) |
 | ↳ | Transit Planning, Intern | New York City, NY | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/f49e3342-759e-4168-b23f-d51e72db5dc2?from=github-us-engineering) |
 | ↳ | Transportation Engineering, Intern | New York City, NY | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/ece1eafa-8578-40b5-a05a-7d53dc535a31?from=github-us-engineering) |
 | ↳ | Transportation Planner, Intern | [New York City, NY](https://coawp.com/go/24c5edf8-919d-44f3-8478-b5dae7120ef6?from=github-us-engineering)<br>[Chicago, IL](https://coawp.com/go/f6f0d5a6-e3ef-4c90-a260-467809f30a1b?from=github-us-engineering) | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/24c5edf8-919d-44f3-8478-b5dae7120ef6?from=github-us-engineering) |
@@ -929,12 +930,10 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **SK hynix** | ECC Design Engineering, Intern | San Jose, CA | Winter 2027<br><sub>6 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/457e367f-7d02-43e7-b878-c59a82e52ae0?from=github-us-engineering) |
 | **AVCON** | Civil Engineering – Airports, Intern | Melbourne, FL | — | Dec 2 | [Apply ↗](https://coawp.com/go/de8ec0d4-9dba-4763-9f06-615e1f3ef7f9?from=github-us-engineering) |
 | **Black & Veatch** | Power System Protection – Studies, Intern | Houston, TX | — | Dec 2 | [Apply ↗](https://coawp.com/go/d868eb5c-60a8-4c07-8054-7405f1a82823?from=github-us-engineering) |
-| **CRH (Dufferin Construction)** | Aggregate & Asphalt Quality Control, Intern | Rochester, NY | — | Dec 2 | [Apply ↗](https://coawp.com/go/aee18958-7462-43cf-9aef-e433eec71239?from=github-us-engineering) |
-| ↳ | Concrete Quality Control, Intern | Rochester, NY | — | Dec 2 | [Apply ↗](https://coawp.com/go/b2383133-e0a8-455d-9c02-95fcbe23d0a4?from=github-us-engineering) |
 
 <p align="right"><sub><a href="#us-engineering-internships-2027">Back to top</a></sub></p>
 
-**[View 1,947 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
+**[View 1,949 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
 
 ## Questions
 
