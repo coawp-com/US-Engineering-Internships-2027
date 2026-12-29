@@ -2,7 +2,7 @@
 
 # US Engineering Internships 2027
 
-Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,066 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,067 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: San Jose, Austin, San Francisco, Houston and New York City. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 8 months long.
 
@@ -27,7 +27,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>The newest 1,096 of 3,066</sub>
+<sub>The newest 1,096 of 3,067</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -438,6 +438,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **ASML** | Field Service Engineer, Intern | Phoenix, AZ | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/35103607-b665-4f3c-9801-f71ac12ca9cb?from=github-us-engineering) |
 | ↳ | Mechanical Analysis Engineer, Intern | Wilton, CT | Summer 2027<br><sub>3 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/3cac4e54-d054-4018-8f69-9995b99c708b?from=github-us-engineering) |
 | ↳ | Optical Engineer, Intern | San Jose, CA | — | Dec 15 | [Apply ↗](https://coawp.com/go/c4c39284-27c4-4870-a9bb-44d01d926928?from=github-us-engineering) |
+| **Bridgestone** | Chemical Engineering, Intern | Lake Charles, LA | 3 months | Dec 15 | [Apply ↗](https://coawp.com/go/e989da17-5b11-49cc-9bc3-3df1a3a0f0b9?from=github-us-engineering) |
 | **BWXT** | Mechanical Engineering, Intern | Jonesborough, TN | — | Dec 15 | [Apply ↗](https://coawp.com/go/3422aa80-c59e-44de-a378-ef4ec134c884?from=github-us-engineering) |
 | **Crane** | Test Engineering – Electrical Test, Intern | Burbank, CA | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/30439ea0-0251-4003-92d6-36cb87bd4120?from=github-us-engineering) |
 | **CRH (Dufferin Construction)** | Construction Management, Intern | Dunbar, WV | — | Dec 15 | [Apply ↗](https://coawp.com/go/a4a0db4b-ad0f-42c7-a28c-fd34e24de804?from=github-us-engineering) |
@@ -929,11 +930,10 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Launch Engineering, Intern | Del Rio, TX | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/12b668c8-3675-4f55-ad3f-351d3228c906?from=github-us-engineering) |
 | ↳ | Process Engineering, Intern | Del Rio, TX | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/c2f45602-3dc8-4322-8c9f-a2f8771d7acb?from=github-us-engineering) |
 | ↳ | Automation /​ Program Engineering, Intern | Del Rio, TX | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/b8173a66-4934-4c8a-a7a5-c5ebc8b1adda?from=github-us-engineering) |
-| **The American Housing** | Construction Management, Intern | Austin, TX | Spring, Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/81ed697c-4c6d-491a-a10a-8a9d3013ade2?from=github-us-engineering) |
 
 <p align="right"><sub><a href="#us-engineering-internships-2027">Back to top</a></sub></p>
 
-**[View 1,970 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
+**[View 1,971 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
 
 ## Questions
 
