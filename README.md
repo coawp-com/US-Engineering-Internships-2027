@@ -2,7 +2,7 @@
 
 # US Engineering Internships 2027
 
-Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,045 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,044 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: San Jose, Austin, San Francisco, Houston and New York City. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 8 months long.
 
@@ -27,7 +27,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>The newest 1,096 of 3,045</sub>
+<sub>The newest 1,095 of 3,044</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -555,7 +555,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Thornton Tomasetti** | Structrual Engineer, Intern | Boston, MA | — | Dec 13 | [Apply ↗](https://coawp.com/go/3a73bcdf-688e-4289-9c99-8513d639c94a?from=github-us-engineering) |
 | ↳ | Structural Engineer, Intern | Boston, MA | — | Dec 13 | [Apply ↗](https://coawp.com/go/8f1ffecd-e493-4e30-b3ab-e376a2e40c87?from=github-us-engineering) |
 | **Trimble** | Hardware/​Software Test Engineer, Intern | Dayton, OH | — | Dec 13 | [Apply ↗](https://coawp.com/go/2878af92-adbe-4373-8137-915342c2df31?from=github-us-engineering) |
-| **Volvo Group (Nova Bus, Prevost)** | Facilities Projects, Intern | Dublin, VA | Spring 2027 | Dec 13 | [Apply ↗](https://coawp.com/go/bf84dc52-67c2-419f-9b5f-97ecdff3b87b?from=github-us-engineering) |
 | **X-energy** | Civil Engineering, Intern | Gaithersburg, MD | Summer 2027 | Dec 13 | [Apply ↗](https://coawp.com/go/d39ce70d-3190-4e97-a57b-99a722d1decd?from=github-us-engineering) |
 | ↳ | Safety Analysis, Intern | Gaithersburg, MD | Summer 2027 | Dec 13 | [Apply ↗](https://coawp.com/go/89d7ac96-c746-4781-bda9-6b7bc2391569?from=github-us-engineering) |
 | ↳ | Systems Engineering, Intern | Gaithersburg, MD | Summer 2027<br><sub>3 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/02c8cebb-2d95-48b5-b793-2d7f8b01b0fa?from=github-us-engineering) |
