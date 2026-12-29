@@ -2,21 +2,21 @@
 
 # US Engineering Internships 2027
 
-Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,065 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,068 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: San Jose, Austin, San Francisco, Houston and New York City. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 8 months long.
 
 ## New this week
 
-<sub>The newest 8 of 125 added in the past 7 days</sub>
+<sub>The newest 5 of 128 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Syska Hennessy Group** | Plumbing Engineering, Intern | San Diego, CA | — | Dec 29 | [Apply ↗](https://coawp.com/go/60896c6b-5d35-4c27-bef4-2fcea7841bb4?from=github-us-engineering) |
+| **Burgess & Niple** | Architectural, Co-op | Cincinnati, OH | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/a0793373-bae1-43ba-ba5f-01089afaa132?from=github-us-engineering) |
+| **Eagle Wireless** | Program, Intern | Saint Louis Park, MN<br>Solon, OH | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/c20bb564-cf1c-40f7-867b-fc9a30ddc4e2?from=github-us-engineering) |
 | **Vallourec** | Engineering, Intern | Houston, TX | — | Dec 29 | [Apply ↗](https://coawp.com/go/23998d0e-6c64-4294-ad5d-9f24a837b412?from=github-us-engineering) |
 | **Legence** | Mechanical Engineering, Intern | San Diego, CA | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/12a37ccf-186a-44ec-a928-45f2bc56680b?from=github-us-engineering) |
-| **Black & Veatch** | Structural Engineer – Substation, Intern | [Cary, NC](https://coawp.com/go/2e17a8cd-1cef-460a-b947-6b0bb8b8b12b?from=github-us-engineering)<br>[Greenwood Village, CO](https://coawp.com/go/cdfe415c-bed4-4535-9c06-e71d2456bd88?from=github-us-engineering) | — | Dec 28 | [Apply ↗](https://coawp.com/go/2e17a8cd-1cef-460a-b947-6b0bb8b8b12b?from=github-us-engineering) |
-| ↳ | Structural Engineer – Transmission Line, Intern | [Overland Park, KS](https://coawp.com/go/80b90c0e-96ed-414e-9022-cd81005d740e?from=github-us-engineering)<br>[Ann Arbor, MI](https://coawp.com/go/b0deaa4a-c253-45f2-b8d7-7b7f1a3d443b?from=github-us-engineering)<br>[Tualatin, OR](https://coawp.com/go/c915f0ad-1bc9-4868-8384-0a6b2a0cdd32?from=github-us-engineering) | — | Dec 28 | [Apply ↗](https://coawp.com/go/80b90c0e-96ed-414e-9022-cd81005d740e?from=github-us-engineering) |
-| **Kiewit** | Equipment Engineer, Intern | Vancouver, WA | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/e739e1bc-d428-43a1-bf25-28c48ee35510?from=github-us-engineering) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -27,10 +27,13 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>The newest 1,096 of 3,065</sub>
+<sub>The newest 1,099 of 3,068</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Syska Hennessy Group** | Plumbing Engineering, Intern | San Diego, CA | — | Dec 29 | [Apply ↗](https://coawp.com/go/60896c6b-5d35-4c27-bef4-2fcea7841bb4?from=github-us-engineering) |
+| **Burgess & Niple** | Architectural, Co-op | Cincinnati, OH | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/a0793373-bae1-43ba-ba5f-01089afaa132?from=github-us-engineering) |
+| **Eagle Wireless** | Program, Intern | Saint Louis Park, MN<br>Solon, OH | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/c20bb564-cf1c-40f7-867b-fc9a30ddc4e2?from=github-us-engineering) |
 | **Vallourec** | Engineering, Intern | Houston, TX | — | Dec 29 | [Apply ↗](https://coawp.com/go/23998d0e-6c64-4294-ad5d-9f24a837b412?from=github-us-engineering) |
 | **Legence** | Mechanical Engineering, Intern | San Diego, CA | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/12a37ccf-186a-44ec-a928-45f2bc56680b?from=github-us-engineering) |
 | **Black & Veatch** | Structural Engineer – Substation, Intern | [Cary, NC](https://coawp.com/go/2e17a8cd-1cef-460a-b947-6b0bb8b8b12b?from=github-us-engineering)<br>[Greenwood Village, CO](https://coawp.com/go/cdfe415c-bed4-4535-9c06-e71d2456bd88?from=github-us-engineering)<br>[Overland Park, KS](https://coawp.com/go/36de6576-a59f-4227-b06b-846a9e9b52d5?from=github-us-engineering) | — | Dec 28 | [Apply ↗](https://coawp.com/go/2e17a8cd-1cef-460a-b947-6b0bb8b8b12b?from=github-us-engineering) |
