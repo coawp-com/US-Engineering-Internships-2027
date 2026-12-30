@@ -2,13 +2,13 @@
 
 # US Engineering Internships 2027
 
-Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,169 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,171 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: Austin, San Jose, San Francisco, Houston and New York City. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 8 months long.
 
 ## New this week
 
-<sub>The newest 5 of 139 added in the past 7 days</sub>
+<sub>The newest 5 of 141 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -27,7 +27,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>The newest 1,109 of 3,169</sub>
+<sub>The newest 1,108 of 3,171</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -91,6 +91,8 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Teledyne** | College Technical, Intern | Woodridge, IL | — | Dec 27 | [Apply ↗](https://coawp.com/go/9940febc-0808-4742-a8f7-9b9415d6a9a1?from=github-us-engineering) |
 | **TMEIC Corporation Americas** | College Scholar, Intern | Roanoke, VA | Summer 2027 | Dec 27 | [Apply ↗](https://coawp.com/go/e584174d-3fbc-47b1-a779-f2e37c8ad4bd?from=github-us-engineering) |
 | **TTM Technologies** | Mechanical Engineering, Intern | [Syracuse, NY](https://coawp.com/go/5858b34a-66a0-46b2-bc63-30d4e4e5d066?from=github-us-engineering)<br>[Farmingdale, NY](https://coawp.com/go/b02092eb-86db-4bea-8efe-59fbdb38f548?from=github-us-engineering)<br>[Chippewa Falls, WI](https://coawp.com/go/884cdad5-5cf4-4d1f-8fa3-a36608f6c27d?from=github-us-engineering)<br><sub>[+1 more posting](https://coawp.com/?near=5128581&radius=country&field=engineering&company=ttm-technologies&q=%22Mechanical%20Engineering%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)</sub> | Summer 2027 | Dec 27 | [Apply ↗](https://coawp.com/go/5858b34a-66a0-46b2-bc63-30d4e4e5d066?from=github-us-engineering) |
+| **Vistra** | Nuclear Major Projects, Intern | Glen Rose, TX | Summer 2027 | Dec 27 | [Apply ↗](https://coawp.com/go/7a0b35de-39d3-4389-8fd6-5ad9aa5afdbe?from=github-us-engineering) |
+| ↳ | Undergrad Electrical Engineering, Intern | Tatum, TX | — | Dec 27 | [Apply ↗](https://coawp.com/go/e70f2061-8d38-49c1-b8a7-4d7ee14036c5?from=github-us-engineering) |
 | **AMETEK** | Engineering, Intern | Atlanta, GA | Winter 2027<br><sub>6 months</sub> | Dec 26 | [Apply ↗](https://coawp.com/go/ef887ddf-5cad-412c-bad5-580af6cb80b9?from=github-us-engineering) |
 | **Dana Incorporated** | Manufacturing Engineer, Co-op | Indiana | — | Dec 26 | [Apply ↗](https://coawp.com/go/0ca6630b-0a07-4b52-a534-730aaa16f664?from=github-us-engineering) |
 | **Gerdau** | Engineering, Intern | Fort Smith, AR | — | Dec 26 | [Apply ↗](https://coawp.com/go/eff061d2-b06c-49f5-a8ac-875c462629e8?from=github-us-engineering) |
@@ -927,12 +929,10 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Engineering Designer – Water, Intern | New York City, NY | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/fb519422-f40e-4c8b-8fe1-65d5f3e3fd6a?from=github-us-engineering) |
 | ↳ | Mechanical Engineering Designer – Baggage Handling, Intern | Irving, TX | — | Dec 3 | [Apply ↗](https://coawp.com/go/b50156b2-0833-4789-8ba9-4e39bc125bd5?from=github-us-engineering) |
 | ↳ | Mechanical Engineering Designer – Fire Protection, Intern | St. Louis, MO<br><sub>Hybrid</sub> | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/30380717-873b-4c2b-b408-9b5c832b262d?from=github-us-engineering) |
-| ↳ | Mechanical Engineering Designer, Intern | [Sherman Oaks, CA](https://coawp.com/go/755263ad-6438-4e1e-819c-db8664ac2ecb?from=github-us-engineering)<br>[St. Louis, MO](https://coawp.com/go/e9b7bf8d-62e8-460d-96f6-8e82bbb7e7ec?from=github-us-engineering)<br><sub>Hybrid</sub> | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/755263ad-6438-4e1e-819c-db8664ac2ecb?from=github-us-engineering) |
-| ↳ | Sustainability, Intern | New York City, NY | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/90a804ce-92ac-4bd7-8bbf-28b77dfd543c?from=github-us-engineering) |
 
 <p align="right"><sub><a href="#us-engineering-internships-2027">Back to top</a></sub></p>
 
-**[View 2,060 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
+**[View 2,063 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
 
 ## Questions
 
