@@ -2,7 +2,7 @@
 
 # US Engineering Internships 2027
 
-Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,135 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,131 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: San Jose, Austin, San Francisco, Houston and New York City. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 8 months long.
 
@@ -27,7 +27,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>The newest 1,110 of 3,135</sub>
+<sub>The newest 1,108 of 3,131</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -211,7 +211,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **General Motors** | Manufacturing Industrial Engineer, Intern | Spring Hill, TN | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/818578c7-c366-4a90-98d1-57c88d8a7e2e?from=github-us-engineering) |
 | ↳ | Manufacturing Metallurgist, Intern | Toledo, OH | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/747f6da0-15a3-4d9d-b910-88879bbebed1?from=github-us-engineering) |
 | ↳ | Manufacturing Weld Engineer, Intern | Lake Orion, MI | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/1faea8d1-73a3-4383-ab30-12ad99f44431?from=github-us-engineering) |
-| **Marmon Holdings** | Production, Intern | Charlottesville, VA | — | Dec 21 | [Apply ↗](https://coawp.com/go/acddabd8-504b-4f18-b272-81c04a2c4103?from=github-us-engineering) |
 | **Motorola Solutions** | Electrical Engineer, Intern | Plantation, FL | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/2028c4d5-1320-4efe-bbe6-24574dec0407?from=github-us-engineering) |
 | **Northrop Grumman** | Quality Engineering, Intern | Rolling Meadows, IL | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/7a6d2be4-6f7d-4a2d-ade5-df853bc22977?from=github-us-engineering) |
 | **PCL Construction** | Estimating, Intern | Tampa, FL | 4 months | Dec 21 | [Apply ↗](https://coawp.com/go/edb27ae6-e561-4eb7-9693-103b4d51b0e5?from=github-us-engineering) |
@@ -760,7 +759,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Arconic** | Industrial Engineer, Intern | Davenport, IA | — | Dec 8 | [Apply ↗](https://coawp.com/go/c743e77b-cf2f-49b9-8874-8f5f726f52eb?from=github-us-engineering) |
 | **AECOM** | Engineering, Intern | Coral Gables, FL<br><sub>Hybrid</sub> | Spring, Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/88ddbf33-3b7a-4590-bcdc-84420469ed7b?from=github-us-engineering) |
 | **Ambiq** | Physical Design, Intern | Austin, TX | — | Dec 8 | [Apply ↗](https://coawp.com/go/3c223e61-6a65-40dd-824e-24c676488a1b?from=github-us-engineering) |
-| **Langan** | Site/​Civil Engineering, Co-op | [Detroit, MI](https://coawp.com/go/ceb6d621-1a88-44a7-9b96-b364913d4e10?from=github-us-engineering)<br>[Phoenix, AZ](https://coawp.com/go/e5a9c6d7-51da-4066-ac12-69a6254f9534?from=github-us-engineering)<br>[Cincinnati, OH](https://coawp.com/go/11d89eb8-50ae-42bb-8e6a-8a7b54e82c45?from=github-us-engineering)<br>[Columbus, OH](https://coawp.com/go/2c6d32eb-c617-4f29-8edf-af1b6d13fb2a?from=github-us-engineering)<br><sub>[+24 more postings](https://coawp.com/?near=5128581&radius=country&field=engineering&company=langan-engineering-and-environmen&q=%22Site%2FCivil%20Engineering%2C%20Co-op%22&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)</sub> | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/ceb6d621-1a88-44a7-9b96-b364913d4e10?from=github-us-engineering) |
+| **Langan** | Site/​Civil Engineering, Co-op | [Detroit, MI](https://coawp.com/go/ceb6d621-1a88-44a7-9b96-b364913d4e10?from=github-us-engineering)<br>[Phoenix, AZ](https://coawp.com/go/e5a9c6d7-51da-4066-ac12-69a6254f9534?from=github-us-engineering)<br>[Cincinnati, OH](https://coawp.com/go/11d89eb8-50ae-42bb-8e6a-8a7b54e82c45?from=github-us-engineering)<br>[Columbus, OH](https://coawp.com/go/2c6d32eb-c617-4f29-8edf-af1b6d13fb2a?from=github-us-engineering)<br><sub>[+23 more postings](https://coawp.com/?near=5128581&radius=country&field=engineering&company=langan-engineering-and-environmen&q=%22Site%2FCivil%20Engineering%2C%20Co-op%22&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)</sub> | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/ceb6d621-1a88-44a7-9b96-b364913d4e10?from=github-us-engineering) |
 | **Howmet Aerospace** | Manufacturing Engineering, Co-op | Barberton, OH | Spring 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/7039167a-f62b-4a8e-a0ad-fc8f448db19c?from=github-us-engineering) |
 | **BGE** | Land/​Site Development, Intern | Palm Beach Gardens, FL | — | Dec 8 | [Apply ↗](https://coawp.com/go/1c1acaac-39b6-4295-8399-299c39f5ce59?from=github-us-engineering) |
 | **Langan** | Landscape Architecture + Planning, Co-op | [Philadelphia, PA](https://coawp.com/go/4272ea98-b085-4167-b6e5-e1f9eaf7feb8?from=github-us-engineering)<br>[New Haven, CT](https://coawp.com/go/c1e55aee-6d08-4cf9-ac34-21919b8db65f?from=github-us-engineering)<br>[San Jose, CA](https://coawp.com/go/5828ac64-6469-430c-9956-0677fba0af68?from=github-us-engineering) | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/4272ea98-b085-4167-b6e5-e1f9eaf7feb8?from=github-us-engineering) |
@@ -935,7 +934,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 <p align="right"><sub><a href="#us-engineering-internships-2027">Back to top</a></sub></p>
 
-**[View 2,025 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
+**[View 2,023 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
 
 ## Questions
 
