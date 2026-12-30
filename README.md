@@ -2,9 +2,9 @@
 
 # US Engineering Internships 2027
 
-Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,114 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,122 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
-Top cities: San Jose, Austin, San Francisco, Houston and New York City. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 8 months long.
+Top cities: San Jose, Austin, San Francisco, Houston and New York City. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 8 months long.
 
 ## New this week
 
@@ -27,7 +27,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>The newest 1,112 of 3,114</sub>
+<sub>The newest 1,112 of 3,122</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -851,10 +851,10 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Lanteris Space** | Space Environments Engineering, Intern | Palo Alto, CA | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/1f779b6e-d96d-435e-ab8e-d34d2c5bc21a?from=github-us-engineering) |
 | **Marvell** | RTL Design, Intern | Santa Clara, CA | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/5caa0dd1-623f-4d1f-a679-dc3a7a38dcd4?from=github-us-engineering) |
 | ↳ | Synthesis and STA, Intern | Santa Clara, CA | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/e09b4103-3427-4cef-8282-f8f100f0bfcc?from=github-us-engineering) |
-| **Moderna** | Manufacturing Sciences & Technology (MS&T), Co-op | Norwood, MA<br>United States | Winter 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/ca824e67-316f-4a04-823a-198f24f6b867?from=github-us-engineering) |
 | **National Laboratory of the Rockies** | Graduate – Data Center Dynamic Modeling, Intern | Golden, CO | — | Dec 6 | [Apply ↗](https://coawp.com/go/2f29972c-15d0-4b33-82ca-089eefc460c0?from=github-us-engineering) |
 | ↳ | Graduate – Grid Scheduling and Ancillary Services, Intern | Golden, CO<br>United States | — | Dec 6 | [Apply ↗](https://coawp.com/go/43875c4b-3a5f-4992-8392-632df7792735?from=github-us-engineering) |
 | **Nordson** | Tooling Engineering, Intern | Loveland, CO | — | Dec 6 | [Apply ↗](https://coawp.com/go/43124691-9456-439a-acd0-29de03f3ab68?from=github-us-engineering) |
+| **Parsons** | Structural Engineer, Intern | Atlanta, GA | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/f3668d41-4068-47e1-9e8f-457398b4d328?from=github-us-engineering) |
 | **PCL Construction** | Estimating, Intern | [Phoenix, AZ](https://coawp.com/go/a62c474f-8e6e-4a8d-aedd-6f61c27c012c?from=github-us-engineering)<br>[Long Beach, CA](https://coawp.com/go/fc2dae71-c493-4023-9f96-4cd6628324e0?from=github-us-engineering) | 4 months | Dec 6 | [Apply ↗](https://coawp.com/go/a62c474f-8e6e-4a8d-aedd-6f61c27c012c?from=github-us-engineering) |
 | ↳ | Field Engineer, Intern | [Texas](https://coawp.com/go/15609aeb-7749-4352-a97e-7cb96985e350?from=github-us-engineering)<br>[Arizona](https://coawp.com/go/327da68e-8f32-447c-8409-ca9525968de1?from=github-us-engineering)<br>[Boise, ID](https://coawp.com/go/35560d2a-ffde-41ae-894b-8c244a569016?from=github-us-engineering)<br>[Colorado](https://coawp.com/go/4e7a51d2-b395-4f65-ba96-3ae79fc8769c?from=github-us-engineering) | 4 months | Dec 6 | [Apply ↗](https://coawp.com/go/15609aeb-7749-4352-a97e-7cb96985e350?from=github-us-engineering) |
 | ↳ | Virtual Design, Intern | Phoenix, AZ | — | Dec 6 | [Apply ↗](https://coawp.com/go/d06b2f33-6f43-4047-9742-8de127b368e0?from=github-us-engineering) |
@@ -935,7 +935,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 <p align="right"><sub><a href="#us-engineering-internships-2027">Back to top</a></sub></p>
 
-**[View 2,002 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
+**[View 2,010 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
 
 ## Questions
 
