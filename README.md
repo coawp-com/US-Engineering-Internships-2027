@@ -2,13 +2,13 @@
 
 # US Engineering Internships 2027
 
-Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,182 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,184 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: Austin, San Jose, San Francisco, Houston and New York City. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 8 months long.
 
 ## New this week
 
-<sub>The newest 5 of 148 added in the past 7 days</sub>
+<sub>The newest 5 of 149 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -27,7 +27,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>The newest 1,108 of 3,182</sub>
+<sub>The newest 1,105 of 3,184</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -88,6 +88,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **ABB** | Manufacturing Engineering, Intern | Hackettstown, NJ | Summer 2027 | Dec 27 | [Apply ↗](https://coawp.com/go/dd0385c0-9d9f-4f66-b503-ff299ad2230c?from=github-us-engineering) |
 | **AMETEK** | Integrated Production Services Design, Intern | Pasadena, CA | — | Dec 27 | [Apply ↗](https://coawp.com/go/1f79a838-565d-48a1-88bf-fb37c6521d10?from=github-us-engineering) |
 | **Black & Veatch** | Quality, Intern | Kansas | — | Dec 27 | [Apply ↗](https://coawp.com/go/a8a3e5c1-cfde-4f0e-a789-b9d5da0794be?from=github-us-engineering) |
+| **KLA** | Field Service Engineer, Intern | [Boise, ID](https://coawp.com/go/03ea6b0b-4f8f-483e-8634-60ba231b9acc?from=github-us-engineering)<br><sub>[+1 more posting](https://coawp.com/?near=5128581&radius=country&field=engineering&company=kla&q=%22Field%20Service%20Engineer%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)</sub> | — | Dec 27 | [Apply ↗](https://coawp.com/go/03ea6b0b-4f8f-483e-8634-60ba231b9acc?from=github-us-engineering) |
 | **Lincoln Electric** | Electrical Engineering Assistant, Intern | Coldwater, OH | — | Dec 27 | [Apply ↗](https://coawp.com/go/431dac71-9750-4450-bb12-c34b732c9a29?from=github-us-engineering) |
 | **Northrop Grumman** | Associate Engineer /​ Engineer Aeronautical, Intern | Palmdale, CA<br>San Diego, CA<br><sub>+4 more</sub> | — | Dec 27 | [Apply ↗](https://coawp.com/go/699db22c-f06d-462f-9f6c-170e0eb5d12d?from=github-us-engineering) |
 | ↳ | Associate Engineer Electrical /​ Engineer Electrical, Intern | Palmdale, CA<br>San Diego, CA<br><sub>+4 more</sub> | — | Dec 27 | [Apply ↗](https://coawp.com/go/f80c90cb-1d60-4812-9310-5449a0ebb7f7?from=github-us-engineering) |
@@ -929,13 +930,10 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Electrical Engineering Designer, Intern | St. Louis, MO<br><sub>Hybrid</sub> | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/da245eae-3cb1-4ed5-8305-2c31ab7a7ba8?from=github-us-engineering) |
 | ↳ | Engineering Designer – Aviation, Intern | Auburn, NH | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/96e90d23-6064-4b87-8bb6-69b991c010a1?from=github-us-engineering) |
 | ↳ | Engineering Designer – Aviation, Intern | San Francisco, CA | — | Dec 3 | [Apply ↗](https://coawp.com/go/dbeb1af5-535c-4ae5-a4c9-03403b734d25?from=github-us-engineering) |
-| ↳ | Engineering Designer – Bridge, Intern | [Olympia, WA](https://coawp.com/go/0834ecce-e0e9-4150-84ca-d406c62feae6?from=github-us-engineering)<br>[Scottsdale, AZ](https://coawp.com/go/554f1b57-d225-4576-a79d-d7126fafe3b5?from=github-us-engineering)<br>[Portland, ME](https://coawp.com/go/62568ce7-3c6e-4c03-8267-fa871417bc08?from=github-us-engineering) | — | Dec 3 | [Apply ↗](https://coawp.com/go/0834ecce-e0e9-4150-84ca-d406c62feae6?from=github-us-engineering) |
-| ↳ | Engineering Designer – Bridge, Intern | Alexandria, VA<br><sub>Hybrid</sub> | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/721ec8f5-0640-47d3-877a-b3055d9fddb6?from=github-us-engineering) |
-| ↳ | Engineering Designer – Bridge, Intern | Tampa, FL<br>Orlando, FL<br><sub>Hybrid, +1 more</sub> | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/831e7fe8-4c9e-45d3-b261-624ca68ee84d?from=github-us-engineering) |
 
 <p align="right"><sub><a href="#us-engineering-internships-2027">Back to top</a></sub></p>
 
-**[View 2,074 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
+**[View 2,079 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
 
 ## Questions
 
