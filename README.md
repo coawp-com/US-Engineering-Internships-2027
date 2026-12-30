@@ -2,7 +2,7 @@
 
 # US Engineering Internships 2027
 
-Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,081 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,085 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: San Jose, Austin, San Francisco, Houston and New York City. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 8 months long.
 
@@ -27,7 +27,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>The newest 1,104 of 3,081</sub>
+<sub>The newest 1,108 of 3,085</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -423,8 +423,8 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Leonardo DRS** | Supplier Quality Engineer, Intern | Melbourne, FL | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/e71116bf-649d-4d18-8063-056364a0ac70?from=github-us-engineering) |
 | **Lincoln Electric** | Engineering, Co-op | Cleveland, OH | Fall 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/e316c639-364e-4c4c-abe5-4afc76560657?from=github-us-engineering) |
 | **Moog** | Development & Additive Manufacturing – FastWorks, Intern | Buffalo, NY | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/a7e41dc2-feea-4125-9f9d-0abbc3221e70?from=github-us-engineering) |
-| **Niagara Bottling** | Manufacturing, Intern | [Milesburg, PA](https://coawp.com/go/17c01859-0a92-4c64-9113-83c36bf74706?from=github-us-engineering)<br>[Stockton, CA](https://coawp.com/go/1f254a73-7221-4596-8d91-fb52459f0719?from=github-us-engineering)<br>[Rialto, CA](https://coawp.com/go/39886fd2-6b4a-45b3-a707-85bb9fb13042?from=github-us-engineering)<br>[Atlanta, GA](https://coawp.com/go/3ee136f8-cc61-4d7e-8e04-8631e3d20aa4?from=github-us-engineering)<br><sub>[+6 more postings](https://coawp.com/?near=5128581&radius=country&field=engineering&company=niagara-bottling&q=%22Manufacturing%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)</sub> | — | Dec 16 | [Apply ↗](https://coawp.com/go/17c01859-0a92-4c64-9113-83c36bf74706?from=github-us-engineering) |
-| ↳ | Manufacturing, Intern | [Baytown, TX](https://coawp.com/go/41138a5b-4b61-47df-a27a-658cb1821195?from=github-us-engineering)<br>[Hazleton, PA](https://coawp.com/go/cb208242-d562-4f3a-a2e6-0f1dc235fea7?from=github-us-engineering)<br>[Ontario, CA](https://coawp.com/go/a3c5ec2c-b435-4517-b027-840994eec112?from=github-us-engineering)<br>[Elsmere, KY](https://coawp.com/go/0bc7b961-f3bd-45f1-84b5-1bd4247cb025?from=github-us-engineering)<br><sub>[+1 more posting](https://coawp.com/?near=5128581&radius=country&field=engineering&company=niagara-bottling&q=%22Manufacturing%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)</sub> | — | Dec 16 | [Apply ↗](https://coawp.com/go/41138a5b-4b61-47df-a27a-658cb1821195?from=github-us-engineering) |
+| **Niagara Bottling** | Manufacturing, Intern | [Milesburg, PA](https://coawp.com/go/17c01859-0a92-4c64-9113-83c36bf74706?from=github-us-engineering)<br>[Stockton, CA](https://coawp.com/go/1f254a73-7221-4596-8d91-fb52459f0719?from=github-us-engineering)<br>[Rialto, CA](https://coawp.com/go/39886fd2-6b4a-45b3-a707-85bb9fb13042?from=github-us-engineering)<br>[Atlanta, GA](https://coawp.com/go/3ee136f8-cc61-4d7e-8e04-8631e3d20aa4?from=github-us-engineering)<br><sub>[+9 more postings](https://coawp.com/?near=5128581&radius=country&field=engineering&company=niagara-bottling&q=%22Manufacturing%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)</sub> | — | Dec 16 | [Apply ↗](https://coawp.com/go/17c01859-0a92-4c64-9113-83c36bf74706?from=github-us-engineering) |
+| ↳ | Manufacturing, Intern | [Baytown, TX](https://coawp.com/go/41138a5b-4b61-47df-a27a-658cb1821195?from=github-us-engineering)<br>[Hazleton, PA](https://coawp.com/go/cb208242-d562-4f3a-a2e6-0f1dc235fea7?from=github-us-engineering)<br>[Ontario, CA](https://coawp.com/go/a3c5ec2c-b435-4517-b027-840994eec112?from=github-us-engineering)<br>[Elsmere, KY](https://coawp.com/go/0bc7b961-f3bd-45f1-84b5-1bd4247cb025?from=github-us-engineering)<br><sub>[+2 more postings](https://coawp.com/?near=5128581&radius=country&field=engineering&company=niagara-bottling&q=%22Manufacturing%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)</sub> | — | Dec 16 | [Apply ↗](https://coawp.com/go/41138a5b-4b61-47df-a27a-658cb1821195?from=github-us-engineering) |
 | **PCL Construction** | Virtual Construction, Intern | Denver, CO | 3 months | Dec 16 | [Apply ↗](https://coawp.com/go/4b2cf410-5beb-4665-b259-b1ca5d1f3d25?from=github-us-engineering) |
 | **Perry Homes** | Construction Management, Intern | Jacksonville, FL | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/36240adf-a7bd-495d-a591-41b14f2ac3ed?from=github-us-engineering) |
 | **Skyworks Solutions** | Analog Mixed-Signal Integrated Circuit Design, Intern | Hillsboro, OR | Summer 2027<br><sub>4 months</sub> | Dec 16 | [Apply ↗](https://coawp.com/go/ac22c212-12ca-42b0-b796-f27161de78bc?from=github-us-engineering) |
