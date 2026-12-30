@@ -2,21 +2,21 @@
 
 # US Engineering Internships 2027
 
-Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,116 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,118 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: San Jose, Austin, San Francisco, Houston and New York City. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 8 months long.
 
 ## New this week
 
-<sub>The newest 16 of 152 added in the past 7 days</sub>
+<sub>The newest 5 of 153 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Celestica** | Engineering, Intern | Plano, TX | — | Dec 29 | [Apply ↗](https://coawp.com/go/082d1c9c-0858-4689-bad8-66a81dca0e01?from=github-us-engineering) |
 | **SOCOTEC Global** | Geotechnical Engineering, Intern | San Jose, CA | Spring, Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/422e6a95-8034-40e2-9344-7b0b5d44795d?from=github-us-engineering) |
 | **VAST** | Construction and Facilities, Intern | Long Beach, CA | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/7bfc0019-bfc2-4335-b634-7a619e746bf4?from=github-us-engineering) |
 | **Fervo Energy** | Construction, Intern | Houston, TX | — | Dec 29 | [Apply ↗](https://coawp.com/go/d0657c87-d098-45bb-b208-dc8872a9b2c5?from=github-us-engineering) |
 | **Quantum Space** | Propulsion Engineering, Intern | Rockville, MD<br>Hawthorne, CA | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/9915c270-8663-433c-bd40-942036d21bc5?from=github-us-engineering) |
-| **RPM International** | Construction Program, Intern | [Detroit, MI](https://coawp.com/go/be330a1f-2f85-4531-be50-67fe08a15a7b?from=github-us-engineering)<br>[Bentonville, AR](https://coawp.com/go/3e84d20f-0141-4b6f-9317-3720f274441a?from=github-us-engineering)<br>[Springfield, IL](https://coawp.com/go/b7996d01-1c2c-49d7-b77b-cf64b402eb6e?from=github-us-engineering)<br>[Louisville, KY](https://coawp.com/go/b20c7ac8-43e4-47fd-a425-aa46b048c136?from=github-us-engineering)<br><sub>[+8 more postings](https://coawp.com/?near=5128581&radius=country&field=engineering&company=rpm-international&q=%22Construction%20Program%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/be330a1f-2f85-4531-be50-67fe08a15a7b?from=github-us-engineering) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -27,10 +27,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>The newest 1,107 of 3,116</sub>
+<sub>The newest 1,111 of 3,118</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Celestica** | Engineering, Intern | Plano, TX | — | Dec 29 | [Apply ↗](https://coawp.com/go/082d1c9c-0858-4689-bad8-66a81dca0e01?from=github-us-engineering) |
 | **SOCOTEC Global** | Geotechnical Engineering, Intern | San Jose, CA | Spring, Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/422e6a95-8034-40e2-9344-7b0b5d44795d?from=github-us-engineering) |
 | **VAST** | Construction and Facilities, Intern | Long Beach, CA | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/7bfc0019-bfc2-4335-b634-7a619e746bf4?from=github-us-engineering) |
 | **Fervo Energy** | Construction, Intern | Houston, TX | — | Dec 29 | [Apply ↗](https://coawp.com/go/d0657c87-d098-45bb-b208-dc8872a9b2c5?from=github-us-engineering) |
@@ -927,10 +928,13 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Littelfuse** | New Product Development Engineering, Intern | Champaign, IL | — | Dec 3 | [Apply ↗](https://coawp.com/go/6af2d214-d8aa-4692-a494-b35f144b879d?from=github-us-engineering) |
 | **Marmon Holdings** | ACS Engineering, Intern | New Hampshire | Summer 2027<br><sub>4 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/687561d8-2110-41b6-9fb5-44974647b6c4?from=github-us-engineering) |
 | ↳ | Applications Engineering, Intern | Manchester, NH | — | Dec 3 | [Apply ↗](https://coawp.com/go/75c21601-604e-4b01-9d78-8f37aa2e02f9?from=github-us-engineering) |
+| ↳ | Design Engineering, Intern | Texas | — | Dec 3 | [Apply ↗](https://coawp.com/go/334c5963-e750-45a2-a1c7-12c45f6847a0?from=github-us-engineering) |
+| ↳ | Developmental Engineering, Intern | Vermont | — | Dec 3 | [Apply ↗](https://coawp.com/go/e8f9f1f3-d89b-4a17-8806-01b4e6d9cbc4?from=github-us-engineering) |
+| ↳ | Fiber Optics Engineering, Intern | Norfolk, VA | — | Dec 3 | [Apply ↗](https://coawp.com/go/b9d0420f-e48f-4868-8342-db4ec623207a?from=github-us-engineering) |
 
 <p align="right"><sub><a href="#us-engineering-internships-2027">Back to top</a></sub></p>
 
-**[View 2,009 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
+**[View 2,007 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
 
 ## Questions
 
