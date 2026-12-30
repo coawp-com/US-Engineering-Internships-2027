@@ -8,15 +8,15 @@ Top cities: Austin, San Jose, San Francisco, Houston and New York City. Terms: S
 
 ## New this week
 
-<sub>The newest 5 of 141 added in the past 7 days</sub>
+<sub>The newest 5 of 142 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **KPFF Consulting Engineers** | Civil Engineering, Intern | Seattle, WA | — | Dec 30 | [Apply ↗](https://coawp.com/go/259a0422-01ca-40cb-aceb-898cc394a6ae?from=github-us-engineering) |
 | **WSP** | Civil Engineering – Underground Transmission, Intern | New York City, NY | Summer 2027<br><sub>3 months</sub> | Dec 30 | [Apply ↗](https://coawp.com/go/7abc60a6-aa83-4da2-a6e1-b843eb9276fe?from=github-us-engineering) |
 | **AECOM** | Engineering, Intern | Honolulu, HI | — | Dec 29 | [Apply ↗](https://coawp.com/go/7ea5754c-e9df-4168-8f2f-4f85624aae05?from=github-us-engineering) |
 | **Celestica** | Engineering, Intern | Plano, TX | — | Dec 29 | [Apply ↗](https://coawp.com/go/082d1c9c-0858-4689-bad8-66a81dca0e01?from=github-us-engineering) |
 | **Kiewit** | Geotechnical Engineer, Intern | Lone Tree, CO | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/2cca1293-47ea-4584-8649-59bfde045720?from=github-us-engineering) |
-| ↳ | Quality, Intern | Dallas, TX | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/3097110b-3459-4c23-be19-d6afc8ba42bf?from=github-us-engineering) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -31,6 +31,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **KPFF Consulting Engineers** | Civil Engineering, Intern | Seattle, WA | — | Dec 30 | [Apply ↗](https://coawp.com/go/259a0422-01ca-40cb-aceb-898cc394a6ae?from=github-us-engineering) |
 | **WSP** | Civil Engineering – Underground Transmission, Intern | New York City, NY | Summer 2027<br><sub>3 months</sub> | Dec 30 | [Apply ↗](https://coawp.com/go/7abc60a6-aa83-4da2-a6e1-b843eb9276fe?from=github-us-engineering) |
 | **AECOM** | Engineering, Intern | [Honolulu, HI](https://coawp.com/go/7ea5754c-e9df-4168-8f2f-4f85624aae05?from=github-us-engineering)<br><sub>[+1 more posting](https://coawp.com/?near=5128581&radius=country&field=engineering&company=aecom&q=%22Engineering%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/7ea5754c-e9df-4168-8f2f-4f85624aae05?from=github-us-engineering) |
 | **Celestica** | Engineering, Intern | Plano, TX | — | Dec 29 | [Apply ↗](https://coawp.com/go/082d1c9c-0858-4689-bad8-66a81dca0e01?from=github-us-engineering) |
@@ -166,7 +167,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **ATA Engineering** | Engineering, Intern | San Diego, CA | — | Dec 23 | [Apply ↗](https://coawp.com/go/551337b0-cf7a-466b-922e-7af799e4ed35?from=github-us-engineering) |
 | **AECOM** | Fire Protection Engineering, Intern | Arlington, VA<br><sub>Hybrid</sub> | Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/87dc35b0-eaa9-4118-96d7-61e9b15249f9?from=github-us-engineering) |
 | **REGENT** | Hydrodynamics Engineering, Intern | North Kingstown, RI | — | Dec 23 | [Apply ↗](https://coawp.com/go/3164b633-9a26-450c-a728-291760fd6695?from=github-us-engineering) |
-| **Stantec** | Transmission Line Engineering – Energy & Resources, Intern | Salt Lake City, UT | Spring 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/72530c1b-0e59-480f-921f-b75fb93376ed?from=github-us-engineering) |
 | **Heron Power** | Electronics Design Engineer, Intern | Scotts Valley, CA | Fall 2027, Spring, Summer 2028 | Dec 22 | [Apply ↗](https://coawp.com/go/c946d1fe-f43a-45d0-9bad-22cba2920bf0?from=github-us-engineering) |
 | **Acuity Brands** | Mechanical Design Engineering, Intern | Decatur, GA | — | Dec 22 | [Apply ↗](https://coawp.com/go/c71698ce-54c6-4bd4-9686-90171f86a83b?from=github-us-engineering) |
 | **AstraZeneca** | Device /​ Packaging Lab, Intern | Durham, NC | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/e7dd1437-20e7-48aa-a04c-cb0c7254b4b5?from=github-us-engineering) |
