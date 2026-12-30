@@ -2,13 +2,13 @@
 
 # US Engineering Internships 2027
 
-Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,101 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,102 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: San Jose, Austin, San Francisco, Houston and New York City. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 8 months long.
 
 ## New this week
 
-<sub>The newest 16 of 149 added in the past 7 days</sub>
+<sub>The newest 16 of 150 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -27,7 +27,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>The newest 1,105 of 3,101</sub>
+<sub>The newest 1,105 of 3,102</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -72,6 +72,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Associate Engineer Electrical /​ Engineer Electrical, Intern | Palmdale, CA<br>San Diego, CA<br><sub>+4 more</sub> | — | Dec 27 | [Apply ↗](https://coawp.com/go/f80c90cb-1d60-4812-9310-5449a0ebb7f7?from=github-us-engineering) |
 | ↳ | Associate Engineer Product Support, Intern | Palmdale, CA<br>San Diego, CA<br><sub>+3 more</sub> | — | Dec 27 | [Apply ↗](https://coawp.com/go/affa69e2-67f9-49d3-8161-ce01f689777e?from=github-us-engineering) |
 | ↳ | Associate Engineer Systems /​ Engineer Systems, Intern | Palmdale, CA<br>San Diego, CA<br><sub>+3 more</sub> | — | Dec 27 | [Apply ↗](https://coawp.com/go/2a2d1774-76e6-403f-8893-a4695d76469f?from=github-us-engineering) |
+| ↳ | Engineer Systems Modeling Simulation, Intern | Palmdale, CA<br>San Diego, CA<br><sub>+4 more</sub> | — | Dec 27 | [Apply ↗](https://coawp.com/go/428f6926-71da-459a-a198-081244782b2a?from=github-us-engineering) |
 | **PCL Construction** | Engineering/​Technical, Intern | Orlando, FL | Summer 2027<br><sub>4 or 8 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/4a76253e-6848-4b99-8298-4b9174c79f57?from=github-us-engineering) |
 | **Teledyne** | College Technical, Intern | Woodridge, IL | — | Dec 27 | [Apply ↗](https://coawp.com/go/9940febc-0808-4742-a8f7-9b9415d6a9a1?from=github-us-engineering) |
 | **TMEIC Corporation Americas** | College Scholar, Intern | Roanoke, VA | Summer 2027 | Dec 27 | [Apply ↗](https://coawp.com/go/e584174d-3fbc-47b1-a779-f2e37c8ad4bd?from=github-us-engineering) |
@@ -929,11 +930,10 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Process Engineering, Intern | Connecticut | — | Dec 3 | [Apply ↗](https://coawp.com/go/193f274e-b96c-4aef-8875-8a65c1fb9d5c?from=github-us-engineering) |
 | ↳ | Process Engineering, Intern | Manchester, NH | — | Dec 3 | [Apply ↗](https://coawp.com/go/6d043a02-0619-4681-be52-114157e0c238?from=github-us-engineering) |
 | ↳ | Process Engineering, Intern | Seymour, CT | — | Dec 3 | [Apply ↗](https://coawp.com/go/8a204c40-c0cc-45ea-bff9-bd2e477a7bc3?from=github-us-engineering) |
-| ↳ | Process Engineering, Intern | Milford, NH | — | Dec 3 | [Apply ↗](https://coawp.com/go/ae45fdcb-788d-4b0d-a7f8-89a97475d604?from=github-us-engineering) |
 
 <p align="right"><sub><a href="#us-engineering-internships-2027">Back to top</a></sub></p>
 
-**[View 1,996 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
+**[View 1,997 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
 
 ## Questions
 
