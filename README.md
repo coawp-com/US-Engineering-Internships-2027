@@ -2,7 +2,7 @@
 
 # US Engineering Internships 2027
 
-Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,176 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,174 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: Austin, San Jose, San Francisco, Houston and New York City. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 8 months long.
 
@@ -27,7 +27,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>The newest 1,106 of 3,176</sub>
+<sub>The newest 1,105 of 3,174</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -676,7 +676,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Structural BIM Design, Intern | White Plains, NY<br>Buffalo, NY<br><sub>Hybrid</sub> | — | Dec 10 | [Apply ↗](https://coawp.com/go/dfa152f5-b32a-4ad6-99ab-75ca20a33c62?from=github-us-engineering) |
 | **Echodyne** | Radar Electrical Engineering, Intern | Kirkland, WA | — | Dec 10 | [Apply ↗](https://coawp.com/go/3c28313a-fe2a-4895-908a-9d82a2e497a5?from=github-us-engineering) |
 | **Etched** | Datapath Architecture, Intern | San Jose, CA | Spring, Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/0aee3e8d-8731-4627-8142-f72d792c566a?from=github-us-engineering) |
-| **The Gund Company** | Process Engineering, Intern | Waukesha, WI | — | Dec 10 | [Apply ↗](https://coawp.com/go/14247132-9faa-442f-b2a0-371d0ced12ff?from=github-us-engineering) |
 | **Echodyne** | Electrical Engineering, Intern | Kirkland, WA | — | Dec 10 | [Apply ↗](https://coawp.com/go/8c0694b6-7cb2-41ae-8ba8-7a833bba76bf?from=github-us-engineering) |
 | **DMC Engineering** | Externship, Intern | Seattle, WA | — | Dec 10 | [Apply ↗](https://coawp.com/go/c701d038-afc0-4836-8586-20b55c51b3a4?from=github-us-engineering) |
 | **AECOM** | Engineering, Intern | [Houston, TX](https://coawp.com/go/f258da42-e76f-4347-9cd4-94d3235aa259?from=github-us-engineering)<br>[Akron, OH](https://coawp.com/go/85e1113e-4af6-47ea-9d6f-70906cdc82a6?from=github-us-engineering) | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/f258da42-e76f-4347-9cd4-94d3235aa259?from=github-us-engineering) |
@@ -933,7 +932,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 <p align="right"><sub><a href="#us-engineering-internships-2027">Back to top</a></sub></p>
 
-**[View 2,070 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
+**[View 2,069 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
 
 ## Questions
 
