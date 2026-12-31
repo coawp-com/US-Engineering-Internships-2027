@@ -2,21 +2,21 @@
 
 # US Engineering Internships 2027
 
-Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,205 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,206 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: Austin, San Jose, San Francisco, Houston and New York City. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 8 months long.
 
 ## New this week
 
-<sub>The newest 6 of 159 added in the past 7 days</sub>
+<sub>The newest 5 of 160 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
-| **KPFF Consulting Engineers** | Structural Engineering, Intern | New York City, NY | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/ad0f977c-e938-4817-945a-3ba9afc6d108?from=github-us-engineering) |
+| **KPFF Consulting Engineers** | Structural Engineering, Intern | Long Beach, CA | — | Dec 30 | [Apply ↗](https://coawp.com/go/073fa726-8e1c-4daa-9ec9-e2bf8441b79d?from=github-us-engineering) |
+| ↳ | Structural Engineering, Intern | New York City, NY | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/ad0f977c-e938-4817-945a-3ba9afc6d108?from=github-us-engineering) |
 | **ADDMAN Engineering** | Additive Engineer, Intern | Statesville, NC | — | Dec 30 | [Apply ↗](https://coawp.com/go/c33ff812-3853-4127-8189-9ff83f7e1b5c?from=github-us-engineering) |
 | **Tools for Humanity** | Engineering, Intern | San Francisco, CA<br><sub>Hybrid</sub> | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/c032161e-934f-48c9-a305-3fb9405723ff?from=github-us-engineering) |
 | **WSP** | Electrical Engineering, Intern | Phoenix, AZ<br>South Jordan, UT | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/5173a54f-8f82-483a-acc4-c54936f79dca?from=github-us-engineering) |
-| **KPFF Consulting Engineers** | Civil Engineering, Intern | [Long Beach, CA](https://coawp.com/go/1f33208e-efa2-4b1c-8fc2-8e73e8667595?from=github-us-engineering)<br>[Seattle, WA](https://coawp.com/go/259a0422-01ca-40cb-aceb-898cc394a6ae?from=github-us-engineering) | — | Dec 30 | [Apply ↗](https://coawp.com/go/1f33208e-efa2-4b1c-8fc2-8e73e8667595?from=github-us-engineering) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -27,11 +27,12 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>The newest 1,105 of 3,205</sub>
+<sub>The newest 1,106 of 3,206</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
-| **KPFF Consulting Engineers** | Structural Engineering, Intern | [New York City, NY](https://coawp.com/go/ad0f977c-e938-4817-945a-3ba9afc6d108?from=github-us-engineering)<br>[San Francisco, CA](https://coawp.com/go/eb32fa4f-3c40-4165-91df-ea837057da47?from=github-us-engineering) | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/ad0f977c-e938-4817-945a-3ba9afc6d108?from=github-us-engineering) |
+| **KPFF Consulting Engineers** | Structural Engineering, Intern | Long Beach, CA | — | Dec 30 | [Apply ↗](https://coawp.com/go/073fa726-8e1c-4daa-9ec9-e2bf8441b79d?from=github-us-engineering) |
+| ↳ | Structural Engineering, Intern | [New York City, NY](https://coawp.com/go/ad0f977c-e938-4817-945a-3ba9afc6d108?from=github-us-engineering)<br>[San Francisco, CA](https://coawp.com/go/eb32fa4f-3c40-4165-91df-ea837057da47?from=github-us-engineering) | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/ad0f977c-e938-4817-945a-3ba9afc6d108?from=github-us-engineering) |
 | **ADDMAN Engineering** | Additive Engineer, Intern | Statesville, NC | — | Dec 30 | [Apply ↗](https://coawp.com/go/c33ff812-3853-4127-8189-9ff83f7e1b5c?from=github-us-engineering) |
 | **Tools for Humanity** | Engineering, Intern | [San Francisco, CA](https://coawp.com/go/c032161e-934f-48c9-a305-3fb9405723ff?from=github-us-engineering)<br><sub>Hybrid, [+1 more posting](https://coawp.com/?near=5128581&radius=country&field=engineering&company=tools-for-humanity&q=%22Engineering%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)</sub> | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/c032161e-934f-48c9-a305-3fb9405723ff?from=github-us-engineering) |
 | **WSP** | Electrical Engineering, Intern | Phoenix, AZ<br>South Jordan, UT | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/5173a54f-8f82-483a-acc4-c54936f79dca?from=github-us-engineering) |
