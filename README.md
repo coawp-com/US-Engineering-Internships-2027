@@ -8,7 +8,7 @@ Top cities: Austin, San Jose, San Francisco, Houston and New York City. Terms: S
 
 ## New this week
 
-<sub>The newest 5 of 129 added in the past 7 days</sub>
+<sub>The newest 5 of 130 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -103,6 +103,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **AMETEK** | Integrated Production Services Design, Intern | Pasadena, CA | — | Dec 27 | [Apply ↗](https://coawp.com/go/1f79a838-565d-48a1-88bf-fb37c6521d10?from=github-us-engineering) |
 | **Black & Veatch** | Quality, Intern | Kansas | — | Dec 27 | [Apply ↗](https://coawp.com/go/a8a3e5c1-cfde-4f0e-a789-b9d5da0794be?from=github-us-engineering) |
 | **Boston Scientific** | Quality Design Assurance Engineer, Intern | Maple Grove, MN | — | Dec 27 | [Apply ↗](https://coawp.com/go/59caf2e1-451f-4307-b1ec-9439f1c3fbe1?from=github-us-engineering) |
+| **Coty** | Electro-Mechanical Engineer, Co-op | Hunt Valley, MD | Spring 2027 | Dec 27 | [Apply ↗](https://coawp.com/go/cb373f4a-02bd-4d87-9032-bb0aeb778cb9?from=github-us-engineering) |
 | **Johnson & Johnson** | Manufacturing Engineering, Co-op | Cornelia, GA | Summer 2027<br><sub>4 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/fb6e4265-b1d8-4ad8-b072-e22cedcfbb95?from=github-us-engineering) |
 | ↳ | Manufacturing, Co-op | Athens, GA | Summer 2027<br><sub>6 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/06466087-0f95-4cce-ba84-9297738a1a76?from=github-us-engineering) |
 | **KLA** | Field Service Engineer, Intern | [Boise, ID](https://coawp.com/go/03ea6b0b-4f8f-483e-8634-60ba231b9acc?from=github-us-engineering)<br><sub>[+1 more posting](https://coawp.com/?near=5128581&radius=country&field=engineering&company=kla&q=%22Field%20Service%20Engineer%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)</sub> | — | Dec 27 | [Apply ↗](https://coawp.com/go/03ea6b0b-4f8f-483e-8634-60ba231b9acc?from=github-us-engineering) |
@@ -928,7 +929,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Antares Nuclear** | Nuclear Engineering, Intern | Los Angeles, CA | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/2bd7e365-ff14-4fe9-897c-9f1e72747eb7?from=github-us-engineering) |
 | **Applied Materials** | Systems Engineering – Optics, Intern | Santa Clara, CA | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/c0af3f6b-3bcd-4ec7-9fbd-4f0d4950e32c?from=github-us-engineering) |
 | **Ardmore Roderick** | Civil Engineering Design, Intern | Chicago, IL | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/e41d2a64-ee7f-4294-8f9b-1dd20ae87697?from=github-us-engineering) |
-| **AstraZeneca** | Internships, Intern | Newark, DE | Summer 2027<br><sub>3 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/bab71201-d0f1-4797-a8e6-4242381816c5?from=github-us-engineering) |
 
 <p align="right"><sub><a href="#us-engineering-internships-2027">Back to top</a></sub></p>
 
