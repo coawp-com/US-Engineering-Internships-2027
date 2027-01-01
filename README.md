@@ -2,7 +2,7 @@
 
 # US Engineering Internships 2027
 
-Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,197 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
+Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,198 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
 Top cities: Austin, San Jose, Houston, San Francisco and New York City. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 8 months long.
 
@@ -27,7 +27,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>The newest 1,100 of 3,197</sub>
+<sub>The newest 1,100 of 3,198</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -377,6 +377,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Optical Engineer, Co-op | Wilton, CT | 6 months | Dec 17 | [Apply ↗](https://coawp.com/go/33723c1a-e695-4f4b-b9ad-1929fa4a7f14?from=github-us-engineering) |
 | ↳ | Process Engineer – Metrology, Inspection, and QC, Intern | Wilton, CT | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/eba95e0e-1614-4de8-97c0-f6e3afb31293?from=github-us-engineering) |
 | **Barr** | Mechanical Engineer, Intern | Salt Lake City, UT<br><sub>Remote</sub> | Summer 2027<br><sub>3 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/49305767-396a-48f7-aa38-861b02e63b6a?from=github-us-engineering) |
+| **Boston Scientific** | Supplier Quality Engineer, Intern | Arden Hills, MN | — | Dec 17 | [Apply ↗](https://coawp.com/go/0e1aa17d-7fa3-4a72-ac6a-7864e895a4aa?from=github-us-engineering) |
 | **Bunge** | Operations Engineering, Co-op | California | 4 months | Dec 17 | [Apply ↗](https://coawp.com/go/37a4e038-3698-4aea-922f-855790f97d35?from=github-us-engineering) |
 | **BWXT** | Design Stress Engineer, Intern | Barberton, OH | — | Dec 17 | [Apply ↗](https://coawp.com/go/e5edefed-3114-4702-98de-8e8df67e228e?from=github-us-engineering) |
 | ↳ | Gage Engineer, Intern | Barberton, OH | — | Dec 17 | [Apply ↗](https://coawp.com/go/17ab45be-b06f-4e28-a39c-bd5d1a360549?from=github-us-engineering) |
@@ -924,11 +925,10 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **First Solar (US)** | Product and Technology, Intern | Perrysburg, OH | Summer 2027 | Dec 4 | [Apply ↗](https://coawp.com/go/477bf626-4397-4d78-8f3e-57036444737a?from=github-us-engineering) |
 | **Coherent** | Electrical Engineer, Intern | Fremont, CA | Spring, Summer 2027 | Dec 4 | [Apply ↗](https://coawp.com/go/b8a90bf5-f741-4e04-90a4-ef5b2c66c4b2?from=github-us-engineering) |
 | **Michael Baker International** | Bridge Engineering, Intern | [Louisville, KY](https://coawp.com/go/608f7c73-dc41-4507-9bf7-9c18e39f12ad?from=github-us-engineering)<br>[Baltimore, MD](https://coawp.com/go/e6869985-0ba2-4596-b639-c9554c5eb61d?from=github-us-engineering)<br>[Connecticut](https://coawp.com/go/72198ed3-1879-46c2-b6dc-54f375139409?from=github-us-engineering) | Summer 2027 | Dec 4 | [Apply ↗](https://coawp.com/go/608f7c73-dc41-4507-9bf7-9c18e39f12ad?from=github-us-engineering) |
-| **Citylogix** | Field Data Collection Technician, Intern | Wakefield, MA<br>Seattle, WA<br><sub>+9 more</sub> | — | Dec 4 | [Apply ↗](https://coawp.com/go/5e5daf59-eaf7-4aca-8dad-03918dc3fbbd?from=github-us-engineering) |
 
 <p align="right"><sub><a href="#us-engineering-internships-2027">Back to top</a></sub></p>
 
-**[View 2,097 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
+**[View 2,098 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
 
 ## Questions
 
