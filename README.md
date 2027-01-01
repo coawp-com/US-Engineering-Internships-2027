@@ -2,21 +2,21 @@
 
 # US Engineering Internships 2027
 
-Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,179 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
+Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,180 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
 Top cities: Austin, San Jose, Houston, San Francisco and New York City. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 8 months long.
 
 ## New this week
 
-<sub>The newest 7 of 135 added in the past 7 days</sub>
+<sub>The newest 7 of 136 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **City of New York** | Design Engineer, Intern | Queens, NY | — | Jan 1 | [Apply ↗](https://coawp.com/go/66b15d1d-65cb-4a60-8419-8ab6720ca340?from=github-us-engineering) |
 | **Atwell** | Land Surveying, Intern | [Fort Worth, TX](https://coawp.com/go/da660666-bdd4-49e6-bcaa-e8cfcd4d8928?from=github-us-engineering)<br>[Broadview Heights, OH](https://coawp.com/go/c8262830-a914-4cbc-bb05-66c8200c94c3?from=github-us-engineering) | Summer 2027 | Dec 31 | [Apply ↗](https://coawp.com/go/da660666-bdd4-49e6-bcaa-e8cfcd4d8928?from=github-us-engineering) |
 | **City and County of San Francisco** | Engineering, Intern | San Francisco, CA<br><sub>Hybrid</sub> | Summer 2027 | Dec 31 | [Apply ↗](https://coawp.com/go/901b9660-f1a8-4075-b5b0-c9ec5cee67f8?from=github-us-engineering) |
 | **Atwell** | Civil Engineering, Intern | Bonita Springs, FL<br>Fort Myers, FL<br><sub>+2 more</sub> | Summer 2027 | Dec 31 | [Apply ↗](https://coawp.com/go/40d64b11-e921-41df-9383-58efee7f57a0?from=github-us-engineering) |
 | **SIG SAUER** | Manufacturing Engineering, Intern | [Sanford, NC](https://coawp.com/go/99b8bb1e-e9c8-489b-b873-15a194605a1d?from=github-us-engineering)<br>[New Hampshire](https://coawp.com/go/af18b40e-9ae1-415c-b385-065c764f6822?from=github-us-engineering) | Summer 2027<br><sub>4 months</sub> | Dec 31 | [Apply ↗](https://coawp.com/go/99b8bb1e-e9c8-489b-b873-15a194605a1d?from=github-us-engineering) |
-| ↳ | CMM Programming, Intern | New Hampshire | Summer 2027<br><sub>4 months</sub> | Dec 31 | [Apply ↗](https://coawp.com/go/ca4aca2d-83d1-4d6a-b548-31893c0e46ac?from=github-us-engineering) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -27,10 +27,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>The newest 1,102 of 3,179</sub>
+<sub>The newest 1,102 of 3,180</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **City of New York** | Design Engineer, Intern | Queens, NY | — | Jan 1 | [Apply ↗](https://coawp.com/go/66b15d1d-65cb-4a60-8419-8ab6720ca340?from=github-us-engineering) |
 | **Atwell** | Land Surveying, Intern | [Fort Worth, TX](https://coawp.com/go/da660666-bdd4-49e6-bcaa-e8cfcd4d8928?from=github-us-engineering)<br>[Broadview Heights, OH](https://coawp.com/go/c8262830-a914-4cbc-bb05-66c8200c94c3?from=github-us-engineering) | Summer 2027 | Dec 31 | [Apply ↗](https://coawp.com/go/da660666-bdd4-49e6-bcaa-e8cfcd4d8928?from=github-us-engineering) |
 | **City and County of San Francisco** | Engineering, Intern | San Francisco, CA<br><sub>Hybrid</sub> | Summer 2027 | Dec 31 | [Apply ↗](https://coawp.com/go/901b9660-f1a8-4075-b5b0-c9ec5cee67f8?from=github-us-engineering) |
 | **Atwell** | Civil Engineering, Intern | Bonita Springs, FL<br>Fort Myers, FL<br><sub>+2 more</sub> | Summer 2027 | Dec 31 | [Apply ↗](https://coawp.com/go/40d64b11-e921-41df-9383-58efee7f57a0?from=github-us-engineering) |
@@ -928,11 +929,10 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Black & Veatch** | Civil Engineer – Geotech, Intern | Overland Park, KS | — | Dec 3 | [Apply ↗](https://coawp.com/go/1c5d9992-07dd-4821-a82a-063434c4e46f?from=github-us-engineering) |
 | **Bloom Energy** | Electrical Engineering – Inverters, Intern | Fremont, CA | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/ff0a333f-f40c-4278-8c93-691765fdb6a0?from=github-us-engineering) |
 | ↳ | Electrical Engineering – Microgrids, Intern | Fremont, CA | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/97cafed5-6946-4847-b1c7-47869645b9ea?from=github-us-engineering) |
-| ↳ | Structural Analysis (FEA) – Modeling, Intern | United States | — | Dec 3 | [Apply ↗](https://coawp.com/go/542f0ea8-beef-499b-876e-c4811809d2a7?from=github-us-engineering) |
 
 <p align="right"><sub><a href="#us-engineering-internships-2027">Back to top</a></sub></p>
 
-**[View 2,077 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
+**[View 2,078 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
 
 ## Questions
 
