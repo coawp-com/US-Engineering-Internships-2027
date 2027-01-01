@@ -2,13 +2,13 @@
 
 # US Engineering Internships 2027
 
-Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,205 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
+Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,200 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
 Top cities: Austin, San Jose, Houston, San Francisco and New York City. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 8 months long.
 
 ## New this week
 
-<sub>The newest 7 of 140 added in the past 7 days</sub>
+<sub>The newest 7 of 127 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -27,7 +27,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>The newest 1,102 of 3,205</sub>
+<sub>The newest 1,101 of 3,200</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -561,7 +561,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Epiroc** | Manufacturing Engineer, Intern | Dexter, MI | Summer 2027 | Dec 14 | [Apply ↗](https://coawp.com/go/e4ab4b42-190a-45be-b4c4-15bfacc6f2fb?from=github-us-engineering) |
 | **FOX** | Product Development Engineer, Intern | Coldwater, MI | — | Dec 14 | [Apply ↗](https://coawp.com/go/c4dba3d0-60cc-448b-9659-35dde136e470?from=github-us-engineering) |
 | **Integer Holdings** | Manufacturing Engineer, Intern | Quakertown, PA | — | Dec 14 | [Apply ↗](https://coawp.com/go/142eb83c-6409-434a-a991-e19323cf4787?from=github-us-engineering) |
-| **Kiewit** | Electrical Design, Intern | Lenexa, KS | Summer 2027 | Dec 14 | [Apply ↗](https://coawp.com/go/701fa5de-8476-49eb-8287-a429f2447345?from=github-us-engineering) |
 | **Lincoln Electric** | Controls Engineering, Intern | Shelby, MI | Summer 2027 | Dec 14 | [Apply ↗](https://coawp.com/go/4976fee3-7c0e-48ad-b631-d7c979bb940f?from=github-us-engineering) |
 | ↳ | Electrical Engineering, Intern | Michigan City, IN | Summer 2027 | Dec 14 | [Apply ↗](https://coawp.com/go/4ebe28ec-1b18-485b-aac7-7f7abd7e5848?from=github-us-engineering) |
 | **Marmon Holdings** | Process Engineering, Intern | Texas | — | Dec 14 | [Apply ↗](https://coawp.com/go/acf702c4-4a2c-48f4-85c5-d76af7bc5f04?from=github-us-engineering) |
@@ -931,7 +930,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 <p align="right"><sub><a href="#us-engineering-internships-2027">Back to top</a></sub></p>
 
-**[View 2,103 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
+**[View 2,099 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
 
 ## Questions
 
