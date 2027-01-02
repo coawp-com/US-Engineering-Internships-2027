@@ -2,7 +2,7 @@
 
 # US Engineering Internships 2027
 
-Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,183 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
+Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,182 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
 Top cities: Austin, San Jose, Houston, San Francisco and New York City. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 8 months long.
 
@@ -27,7 +27,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>The newest 1,103 of 3,183</sub>
+<sub>The newest 1,103 of 3,182</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -393,7 +393,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Dana Incorporated** | Engineering, Co-op | Toledo, OH | — | Dec 17 | [Apply ↗](https://coawp.com/go/e4eb9c20-1a90-47b4-8442-fbdd884a1071?from=github-us-engineering) |
 | **First Quality** | EHS, Intern | Pennsylvania | — | Dec 17 | [Apply ↗](https://coawp.com/go/d0f029b0-b7e5-410d-83ff-bad6817ff4dc?from=github-us-engineering) |
 | ↳ | Maintenance/​Reliability, Intern | Lewistown, PA | — | Dec 17 | [Apply ↗](https://coawp.com/go/af7db83d-145d-45c5-9f04-71c094fd6542?from=github-us-engineering) |
-| **Flex** | Plastic Molding Engineering, Co-op | Libertyville, IL | Spring 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/00601608-f2e2-4459-b226-67f4b590057d?from=github-us-engineering) |
 | **FormFactor** | Semiconductor Engineering, Intern | Farmers Branch, TX | — | Dec 17 | [Apply ↗](https://coawp.com/go/d99d06f6-8135-4e5f-a7b7-b153101908c1?from=github-us-engineering) |
 | **Freudenberg Group** | Engineering, Intern | Howell, MI | — | Dec 17 | [Apply ↗](https://coawp.com/go/74a4fb05-2356-4599-9034-4af7d8116162?from=github-us-engineering) |
 | ↳ | Global Engineering, Intern | Howell, MI | — | Dec 17 | [Apply ↗](https://coawp.com/go/2d03e81f-6d98-4b25-893a-38849fb86d68?from=github-us-engineering) |
@@ -928,10 +927,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Ardmore Roderick** | Civil Engineering Design, Intern | Chicago, IL | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/e41d2a64-ee7f-4294-8f9b-1dd20ae87697?from=github-us-engineering) |
 | **AstraZeneca** | Internships, Intern | Newark, DE | Summer 2027<br><sub>3 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/bab71201-d0f1-4797-a8e6-4242381816c5?from=github-us-engineering) |
 | ↳ | Undergraduate, Intern | Coppell, TX | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/29ccc668-3ecd-4c88-a76d-0aca65da7552?from=github-us-engineering) |
+| ↳ | Undergraduate, Intern | Redwood City, CA | — | Dec 3 | [Apply ↗](https://coawp.com/go/9ece7c5d-ee5c-44ec-ab6d-c450cf07724c?from=github-us-engineering) |
 
 <p align="right"><sub><a href="#us-engineering-internships-2027">Back to top</a></sub></p>
 
-**[View 2,080 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
+**[View 2,079 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
 
 ## Questions
 
