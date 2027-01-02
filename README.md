@@ -2,7 +2,7 @@
 
 # US Engineering Internships 2027
 
-Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,184 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 2, 2027.
+Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,179 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 2, 2027.
 
 Top cities: Austin, San Jose, San Francisco, Houston and New York City. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 8 months long.
 
@@ -27,7 +27,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>The newest 1,105 of 3,184</sub>
+<sub>The newest 1,105 of 3,179</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -307,7 +307,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **ATC** | Civil Engineering, Intern | Pewaukee, WI<br>De Pere, WI<br><sub>+1 more</sub> | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/e42ef66e-8d1d-46e5-97ea-29830590b1a0?from=github-us-engineering) |
 | ↳ | Operations Engineering, Intern | Pewaukee, WI | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/17620c1f-2fb6-4b83-bbb9-b94a04043530?from=github-us-engineering) |
 | ↳ | System Planning, Intern | Pewaukee, WI<br>Kingsford, MI<br><sub>+2 more</sub> | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/e07c3528-f4e7-4737-a56e-d4dcba956c4b?from=github-us-engineering) |
-| **AtkinsRéalis** | Water Infrastructure Engineering, Intern | [Escanaba, MI](https://coawp.com/go/b6a087d0-6334-47f0-8f7b-862d324677ab?from=github-us-engineering)<br>[Henderson, NV](https://coawp.com/go/766cb092-2d4b-4b88-8116-c7b7547850ea?from=github-us-engineering) | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/b6a087d0-6334-47f0-8f7b-862d324677ab?from=github-us-engineering) |
+| **AtkinsRéalis** | Water Infrastructure Engineering, Intern | Escanaba, MI | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/b6a087d0-6334-47f0-8f7b-862d324677ab?from=github-us-engineering) |
 | ↳ | Water Infrastructure, Intern | Escanaba, MI | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/4fc4bb61-f584-4672-bbd3-243d34202786?from=github-us-engineering) |
 | **Baxter** | Co-op | Skaneateles, NY | — | Dec 20 | [Apply ↗](https://coawp.com/go/077a05f6-6bb4-45a2-84f8-52eabfc5e364?from=github-us-engineering) |
 | ↳ | Manufacturing, Intern | Batesville, IN | — | Dec 20 | [Apply ↗](https://coawp.com/go/41c2285e-88bf-4146-8283-882acb533f21?from=github-us-engineering) |
@@ -933,10 +933,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Baker Hughes** | Manufacturing, Co-op | Texas | — | Dec 3 | [Apply ↗](https://coawp.com/go/bd58d4de-9abf-4b92-b255-c67d30f4ff02?from=github-us-engineering) |
 | **Black & Veatch** | Civil Engineer – Geotech, Intern | Overland Park, KS | — | Dec 3 | [Apply ↗](https://coawp.com/go/1c5d9992-07dd-4821-a82a-063434c4e46f?from=github-us-engineering) |
 | **Bloom Energy** | Electrical Engineering – Inverters, Intern | Fremont, CA | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/ff0a333f-f40c-4278-8c93-691765fdb6a0?from=github-us-engineering) |
+| ↳ | Electrical Engineering – Microgrids, Intern | Fremont, CA | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/97cafed5-6946-4847-b1c7-47869645b9ea?from=github-us-engineering) |
 
 <p align="right"><sub><a href="#us-engineering-internships-2027">Back to top</a></sub></p>
 
-**[View 2,079 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
+**[View 2,074 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=us-engineering)**
 
 ## Questions
 
