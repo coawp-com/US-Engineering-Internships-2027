@@ -2,21 +2,21 @@
 
 # US Engineering Internships 2027
 
-Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,183 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 2, 2027.
+Summer, Fall and Spring 2027 engineering internships and co-ops in the US, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **3,184 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 2, 2027.
 
-Top cities: Austin, San Jose, Houston, San Francisco and New York City. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 8 months long.
+Top cities: Austin, San Jose, San Francisco, Houston and New York City. Terms: Spring, Summer and Fall 2027, mostly 3, 4, 6 or 8 months long.
 
 ## New this week
 
-<sub>The newest 6 of 138 added in the past 7 days</sub>
+<sub>The newest 5 of 139 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Relling** | Manufacturing Engineering, Intern | San Francisco, CA | 3 or 4 months | Jan 2 | [Apply ↗](https://coawp.com/go/c3ab8693-bbf0-4de6-a29a-267566885d1a?from=github-us-engineering) |
 | **City of New York** | Design Engineer, Intern | Queens, NY | — | Jan 1 | [Apply ↗](https://coawp.com/go/66b15d1d-65cb-4a60-8419-8ab6720ca340?from=github-us-engineering) |
 | **Northrop Grumman** | Electrical Engineer, Intern | Linthicum, MD | Summer 2027 | Dec 31 | [Apply ↗](https://coawp.com/go/589b6860-5ac0-4a54-bdf1-f1f1b61fc622?from=github-us-engineering) |
 | ↳ | Process & Product Engineer, Intern | Manhattan Beach, CA | Summer 2027 | Dec 31 | [Apply ↗](https://coawp.com/go/f64a2403-1779-47b4-9b25-823c79375ff7?from=github-us-engineering) |
 | ↳ | Quality Engineering, Intern | Sunnyvale, CA | Summer 2027 | Dec 31 | [Apply ↗](https://coawp.com/go/29711550-3653-46f4-9605-9c2c788b1c84?from=github-us-engineering) |
-| **Atwell** | Land Surveying, Intern | [Fort Worth, TX](https://coawp.com/go/da660666-bdd4-49e6-bcaa-e8cfcd4d8928?from=github-us-engineering)<br>[Broadview Heights, OH](https://coawp.com/go/c8262830-a914-4cbc-bb05-66c8200c94c3?from=github-us-engineering) | Summer 2027 | Dec 31 | [Apply ↗](https://coawp.com/go/da660666-bdd4-49e6-bcaa-e8cfcd4d8928?from=github-us-engineering) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -27,10 +27,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Engineering
 
-<sub>The newest 1,104 of 3,183</sub>
+<sub>The newest 1,105 of 3,184</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Relling** | Manufacturing Engineering, Intern | San Francisco, CA | 3 or 4 months | Jan 2 | [Apply ↗](https://coawp.com/go/c3ab8693-bbf0-4de6-a29a-267566885d1a?from=github-us-engineering) |
 | **City of New York** | Design Engineer, Intern | Queens, NY | — | Jan 1 | [Apply ↗](https://coawp.com/go/66b15d1d-65cb-4a60-8419-8ab6720ca340?from=github-us-engineering) |
 | **Northrop Grumman** | Electrical Engineer, Intern | Linthicum, MD | Summer 2027 | Dec 31 | [Apply ↗](https://coawp.com/go/589b6860-5ac0-4a54-bdf1-f1f1b61fc622?from=github-us-engineering) |
 | ↳ | Process & Product Engineer, Intern | Manhattan Beach, CA | Summer 2027 | Dec 31 | [Apply ↗](https://coawp.com/go/f64a2403-1779-47b4-9b25-823c79375ff7?from=github-us-engineering) |
